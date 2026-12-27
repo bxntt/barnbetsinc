@@ -1,7 +1,97 @@
 {
-  "generated_at": "2026-12-26T08:41:18.666794+00:00",
-  "count": 150,
+  "generated_at": "2026-12-27T09:28:38.098824+00:00",
+  "count": 145,
   "predictions": [
+    {
+      "game_id": "6e25088f50cd8557f2fbf145a870ad55",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:30:00Z",
+      "home_team": "Mississippi St Bulldogs",
+      "away_team": "Campbell Fighting Camels",
+      "market": "h2h",
+      "pick": "Mississippi St Bulldogs ML",
+      "selection": "Mississippi St Bulldogs",
+      "point": null,
+      "prob": 0.951,
+      "prob_pct": 95.1,
+      "confidence": 0.51,
+      "model_prob_pct": null,
+      "market_prob_pct": 95.1,
+      "fair_price_american": -1939,
+      "outcomes": [
+        {
+          "label": "Mississippi St Bulldogs ML",
+          "prob_pct": 95.1
+        },
+        {
+          "label": "Campbell Fighting Camels ML",
+          "prob_pct": 4.9
+        }
+      ],
+      "context": null,
+      "rationale": "Mississippi St Bulldogs is the 95% pick to win \u2014 a clear call."
+    },
+    {
+      "game_id": "b0d271e9ede8a6cbda8abe843811259f",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-28T22:00:00Z",
+      "home_team": "Old Dominion Monarchs",
+      "away_team": "Charleston Southern Buccaneers",
+      "market": "h2h",
+      "pick": "Old Dominion Monarchs ML",
+      "selection": "Old Dominion Monarchs",
+      "point": null,
+      "prob": 0.9396,
+      "prob_pct": 94.0,
+      "confidence": 0.47,
+      "model_prob_pct": null,
+      "market_prob_pct": 94.0,
+      "fair_price_american": -1555,
+      "outcomes": [
+        {
+          "label": "Old Dominion Monarchs ML",
+          "prob_pct": 94.0
+        },
+        {
+          "label": "Charleston Southern Buccaneers ML",
+          "prob_pct": 6.0
+        }
+      ],
+      "context": null,
+      "rationale": "Old Dominion Monarchs is the 94% pick to win \u2014 a clear call."
+    },
+    {
+      "game_id": "05df94b23600bcb58539bac252393ba0",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T03:00:00Z",
+      "home_team": "Washington Huskies",
+      "away_team": "Cornell Big Red",
+      "market": "h2h",
+      "pick": "Washington Huskies ML",
+      "selection": "Washington Huskies",
+      "point": null,
+      "prob": 0.9134,
+      "prob_pct": 91.3,
+      "confidence": 0.55,
+      "model_prob_pct": null,
+      "market_prob_pct": 91.3,
+      "fair_price_american": -1055,
+      "outcomes": [
+        {
+          "label": "Washington Huskies ML",
+          "prob_pct": 91.3
+        },
+        {
+          "label": "Cornell Big Red ML",
+          "prob_pct": 8.7
+        }
+      ],
+      "context": null,
+      "rationale": "Washington Huskies is the 91% pick to win \u2014 a clear call."
+    },
     {
       "game_id": "1959255d1e50cb582a1aaece9ae0fa0e",
       "sport_key": "americanfootball_ncaaf",
@@ -13,12 +103,12 @@
       "pick": "South Carolina Gamecocks ML",
       "selection": "South Carolina Gamecocks",
       "point": null,
-      "prob": 0.8589,
+      "prob": 0.8588,
       "prob_pct": 85.9,
       "confidence": 0.62,
       "model_prob_pct": null,
       "market_prob_pct": 85.9,
-      "fair_price_american": -609,
+      "fair_price_american": -608,
       "outcomes": [
         {
           "label": "South Carolina Gamecocks ML",
@@ -75,12 +165,12 @@
       "pick": "San Francisco 49ers ML",
       "selection": "San Francisco 49ers",
       "point": null,
-      "prob": 0.8401,
+      "prob": 0.8402,
       "prob_pct": 84.0,
       "confidence": 0.43,
       "model_prob_pct": 77.1,
-      "market_prob_pct": 93.8,
-      "fair_price_american": -525,
+      "market_prob_pct": 93.7,
+      "fair_price_american": -526,
       "outcomes": [
         {
           "label": "San Francisco 49ers ML",
@@ -127,6 +217,96 @@
       "rationale": "UCLA Bruins is the 84% pick to win \u2014 a clear call."
     },
     {
+      "game_id": "1c01d567fb86e496895ccc9337c1f16f",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:00:00Z",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Jackson St Tigers",
+      "market": "spreads",
+      "pick": "Jackson St Tigers +34.5",
+      "selection": "Jackson St Tigers",
+      "point": 34.5,
+      "prob": 0.7924,
+      "prob_pct": 79.2,
+      "confidence": 0.43,
+      "model_prob_pct": 99.9,
+      "market_prob_pct": 50.1,
+      "fair_price_american": -382,
+      "outcomes": [
+        {
+          "label": "Jackson St Tigers +34.5",
+          "prob_pct": 79.2
+        },
+        {
+          "label": "Ole Miss Rebels -34.5",
+          "prob_pct": 20.8
+        }
+      ],
+      "context": null,
+      "rationale": "Expected ~3.2-point margin; Jackson St Tigers +34.5 is the 79% side to cover \u2014 a clear call."
+    },
+    {
+      "game_id": "8bd1b32adc46d36cd86f9811570feed0",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:30:00Z",
+      "home_team": "Texas Tech Red Raiders",
+      "away_team": "Miss Valley St Delta Devils",
+      "market": "spreads",
+      "pick": "Miss Valley St Delta Devils +36",
+      "selection": "Miss Valley St Delta Devils",
+      "point": 36.0,
+      "prob": 0.7924,
+      "prob_pct": 79.2,
+      "confidence": 0.43,
+      "model_prob_pct": 100.0,
+      "market_prob_pct": 50.2,
+      "fair_price_american": -382,
+      "outcomes": [
+        {
+          "label": "Miss Valley St Delta Devils +36",
+          "prob_pct": 79.2
+        },
+        {
+          "label": "Texas Tech Red Raiders -36.5",
+          "prob_pct": 20.8
+        }
+      ],
+      "context": null,
+      "rationale": "Expected ~0.8-point margin; Miss Valley St Delta Devils +36 is the 79% side to cover \u2014 a clear call."
+    },
+    {
+      "game_id": "d326057374497f1602ae8d72ef618254",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:00:00Z",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Gardner-Webb Bulldogs",
+      "market": "spreads",
+      "pick": "Gardner-Webb Bulldogs +32.5",
+      "selection": "Gardner-Webb Bulldogs",
+      "point": 32.5,
+      "prob": 0.7915,
+      "prob_pct": 79.1,
+      "confidence": 0.43,
+      "model_prob_pct": 99.7,
+      "market_prob_pct": 50.3,
+      "fair_price_american": -380,
+      "outcomes": [
+        {
+          "label": "Gardner-Webb Bulldogs +32.5",
+          "prob_pct": 79.1
+        },
+        {
+          "label": "Kentucky Wildcats -32.5",
+          "prob_pct": 20.9
+        }
+      ],
+      "context": null,
+      "rationale": "Expected ~3.7-point margin; Gardner-Webb Bulldogs +32.5 is the 79% side to cover \u2014 a clear call."
+    },
+    {
       "game_id": "d9a186d988a3ede2a33e504f4890fe52",
       "sport_key": "americanfootball_nfl",
       "sport_title": "NFL",
@@ -137,26 +317,56 @@
       "pick": "Buffalo Bills ML",
       "selection": "Buffalo Bills",
       "point": null,
-      "prob": 0.7948,
-      "prob_pct": 79.5,
-      "confidence": 0.43,
+      "prob": 0.7913,
+      "prob_pct": 79.1,
+      "confidence": 0.42,
       "model_prob_pct": 69.4,
       "market_prob_pct": 93.3,
-      "fair_price_american": -387,
+      "fair_price_american": -379,
       "outcomes": [
         {
           "label": "Buffalo Bills ML",
-          "prob_pct": 79.5
+          "prob_pct": 79.1
         },
         {
           "label": "Miami Dolphins ML",
-          "prob_pct": 20.5
+          "prob_pct": 20.9
         }
       ],
       "context": {
         "notes": "ESPN: game is Final."
       },
       "rationale": "Buffalo Bills is the 79% pick to win \u2014 a clear call. ESPN: game is Final."
+    },
+    {
+      "game_id": "d98dd78f86ea6c6296b9191a1f193391",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T02:00:00Z",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Incarnate Word Cardinals",
+      "market": "spreads",
+      "pick": "Incarnate Word Cardinals +35.5",
+      "selection": "Incarnate Word Cardinals",
+      "point": 35.5,
+      "prob": 0.7908,
+      "prob_pct": 79.1,
+      "confidence": 0.43,
+      "model_prob_pct": 99.9,
+      "market_prob_pct": 49.8,
+      "fair_price_american": -378,
+      "outcomes": [
+        {
+          "label": "Incarnate Word Cardinals +35.5",
+          "prob_pct": 79.1
+        },
+        {
+          "label": "Arizona Wildcats -37.5",
+          "prob_pct": 20.9
+        }
+      ],
+      "context": null,
+      "rationale": "Expected ~3.4-point margin; Incarnate Word Cardinals +35.5 is the 79% side to cover \u2014 a clear call."
     },
     {
       "game_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
@@ -191,220 +401,188 @@
       "rationale": "North Dakota State Bison is the 79% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "5f1cdbe314b89155d9de7d41a4d30e41",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T03:00:00Z",
-      "home_team": "San Jose Sharks",
-      "away_team": "Vegas Golden Knights",
-      "market": "spreads",
-      "pick": "San Jose Sharks +1.5",
-      "selection": "San Jose Sharks",
-      "point": 1.5,
-      "prob": 0.7435,
-      "prob_pct": 74.4,
-      "confidence": 0.46,
-      "model_prob_pct": 84.6,
-      "market_prob_pct": 61.6,
-      "fair_price_american": -290,
-      "outcomes": [
-        {
-          "label": "San Jose Sharks +1.5",
-          "prob_pct": 74.4
-        },
-        {
-          "label": "Vegas Golden Knights -1.5",
-          "prob_pct": 25.6
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~0.7-point margin; San Jose Sharks +1.5 is the 74% side to cover \u2014 a clear call."
-    },
-    {
-      "game_id": "cc30631327306a79d55eefb6e8533254",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T03:00:00Z",
-      "home_team": "Los Angeles Kings",
-      "away_team": "Utah Mammoth",
-      "market": "spreads",
-      "pick": "Los Angeles Kings +1.5",
-      "selection": "Los Angeles Kings",
-      "point": 1.5,
-      "prob": 0.731,
-      "prob_pct": 73.1,
-      "confidence": 0.65,
-      "model_prob_pct": 75.7,
-      "market_prob_pct": 69.5,
-      "fair_price_american": -272,
-      "outcomes": [
-        {
-          "label": "Los Angeles Kings +1.5",
-          "prob_pct": 73.1
-        },
-        {
-          "label": "Utah Mammoth -1.5",
-          "prob_pct": 26.9
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~0.0-point margin; Los Angeles Kings +1.5 is the 73% side to cover \u2014 a clear call."
-    },
-    {
-      "game_id": "93c0f4b947b1a354841affcf8e99b8ae",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Boston Bruins",
-      "away_team": "New York Islanders",
-      "market": "spreads",
-      "pick": "New York Islanders +1.5",
-      "selection": "New York Islanders",
-      "point": 1.5,
-      "prob": 0.7179,
-      "prob_pct": 71.8,
-      "confidence": 0.62,
-      "model_prob_pct": 74.9,
-      "market_prob_pct": 67.5,
-      "fair_price_american": -254,
-      "outcomes": [
-        {
-          "label": "New York Islanders +1.5",
-          "prob_pct": 71.8
-        },
-        {
-          "label": "Boston Bruins -1.5",
-          "prob_pct": 28.2
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~0.0-point margin; New York Islanders +1.5 is the 72% side to cover \u2014 a clear call."
-    },
-    {
-      "game_id": "e69eb022c3cc916714a48e311539e72e",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T17:00:00Z",
-      "home_team": "Northwestern Wildcats",
-      "away_team": "Virginia Cavaliers",
-      "market": "totals",
-      "pick": "Over 42.5",
-      "selection": "Over",
-      "point": 42.5,
-      "prob": 0.7176,
-      "prob_pct": 71.8,
-      "confidence": 0.41,
-      "model_prob_pct": 85.5,
-      "market_prob_pct": 51.0,
-      "fair_price_american": -254,
-      "outcomes": [
-        {
-          "label": "Over 42.5",
-          "prob_pct": 71.8
-        },
-        {
-          "label": "Under 42.5",
-          "prob_pct": 28.2
-        }
-      ],
-      "context": {
-        "notes": "ESPN: Bad Boy Mowers Pinstripe Bowl."
-      },
-      "rationale": "Expected ~54.1 combined points; Over 42.5 is the 72% call \u2014 a clear call. ESPN: Bad Boy Mowers Pinstripe Bowl."
-    },
-    {
-      "game_id": "81b0c9d71581164c4ad3a7649eb2eb90",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T20:30:00Z",
-      "home_team": "North Carolina Tar Heels",
-      "away_team": "Illinois Fighting Illini",
+      "game_id": "187caecaf091f8458d10647c13cb7c38",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T01:00:00Z",
+      "home_team": "Tarleton State Texans",
+      "away_team": "West Florida Argonauts",
       "market": "h2h",
-      "pick": "North Carolina Tar Heels ML",
-      "selection": "North Carolina Tar Heels",
+      "pick": "Tarleton State Texans ML",
+      "selection": "Tarleton State Texans",
       "point": null,
-      "prob": 0.7169,
-      "prob_pct": 71.7,
-      "confidence": 0.62,
+      "prob": 0.7812,
+      "prob_pct": 78.1,
+      "confidence": 0.54,
       "model_prob_pct": null,
-      "market_prob_pct": 71.7,
-      "fair_price_american": -253,
+      "market_prob_pct": 78.1,
+      "fair_price_american": -357,
       "outcomes": [
         {
-          "label": "North Carolina Tar Heels ML",
-          "prob_pct": 71.7
+          "label": "Tarleton State Texans ML",
+          "prob_pct": 78.1
         },
         {
-          "label": "Illinois Fighting Illini ML",
-          "prob_pct": 28.3
+          "label": "West Florida Argonauts ML",
+          "prob_pct": 21.9
+        }
+      ],
+      "context": null,
+      "rationale": "Tarleton State Texans is the 78% pick to win \u2014 a clear call."
+    },
+    {
+      "game_id": "5842eba937740ae02ed257b67881dc26",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T01:00:00Z",
+      "home_team": "LSU Tigers",
+      "away_team": "Washington St Cougars",
+      "market": "spreads",
+      "pick": "Washington St Cougars +20.5",
+      "selection": "Washington St Cougars",
+      "point": 20.5,
+      "prob": 0.7749,
+      "prob_pct": 77.5,
+      "confidence": 0.43,
+      "model_prob_pct": 97.3,
+      "market_prob_pct": 50.0,
+      "fair_price_american": -344,
+      "outcomes": [
+        {
+          "label": "Washington St Cougars +20.5",
+          "prob_pct": 77.5
+        },
+        {
+          "label": "LSU Tigers -20.5",
+          "prob_pct": 22.5
+        }
+      ],
+      "context": null,
+      "rationale": "Expected ~0.3-point margin; Washington St Cougars +20.5 is the 77% side to cover \u2014 a clear call."
+    },
+    {
+      "game_id": "1d08c42d1c7e9e05aa7999caa59e843d",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T20:40:00Z",
+      "home_team": "Houston Rockets",
+      "away_team": "Oklahoma City Thunder",
+      "market": "spreads",
+      "pick": "Oklahoma City Thunder +16",
+      "selection": "Oklahoma City Thunder",
+      "point": 16.0,
+      "prob": 0.721,
+      "prob_pct": 72.1,
+      "confidence": 0.43,
+      "model_prob_pct": 87.7,
+      "market_prob_pct": 49.8,
+      "fair_price_american": -258,
+      "outcomes": [
+        {
+          "label": "Oklahoma City Thunder +16",
+          "prob_pct": 72.1
+        },
+        {
+          "label": "Houston Rockets -16",
+          "prob_pct": 27.9
+        }
+      ],
+      "context": null,
+      "rationale": "Expected ~2.1-point margin; Oklahoma City Thunder +16 is the 72% side to cover \u2014 a clear call."
+    },
+    {
+      "game_id": "5629844b64f516e3ac845e724ab277ff",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "Orlando Magic",
+      "away_team": "Milwaukee Bucks",
+      "market": "h2h",
+      "pick": "Orlando Magic ML",
+      "selection": "Orlando Magic",
+      "point": null,
+      "prob": 0.7198,
+      "prob_pct": 72.0,
+      "confidence": 0.81,
+      "model_prob_pct": 71.0,
+      "market_prob_pct": 73.2,
+      "fair_price_american": -257,
+      "outcomes": [
+        {
+          "label": "Orlando Magic ML",
+          "prob_pct": 72.0
+        },
+        {
+          "label": "Milwaukee Bucks ML",
+          "prob_pct": 28.0
         }
       ],
       "context": {
-        "notes": "ESPN: Duke's Mayo Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "North Carolina Tar Heels is the 72% pick to win \u2014 a clear call. ESPN: Duke's Mayo Bowl."
+      "rationale": "Orlando Magic is the 72% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "c96a3e9e40569b4ed5a546dff131c61d",
+      "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
       "sport_key": "americanfootball_nfl",
       "sport_title": "NFL",
-      "commence_time": "2027-01-02T21:30:00Z",
-      "home_team": "Jacksonville Jaguars",
-      "away_team": "Washington Commanders",
+      "commence_time": "2027-01-01T01:15:00Z",
+      "home_team": "Cincinnati Bengals",
+      "away_team": "Baltimore Ravens",
       "market": "h2h",
-      "pick": "Jacksonville Jaguars ML",
-      "selection": "Jacksonville Jaguars",
+      "pick": "Cincinnati Bengals ML",
+      "selection": "Cincinnati Bengals",
       "point": null,
       "prob": 0.7167,
       "prob_pct": 71.7,
-      "confidence": 0.44,
-      "model_prob_pct": 65.2,
-      "market_prob_pct": 80.2,
+      "confidence": 0.63,
+      "model_prob_pct": 68.9,
+      "market_prob_pct": 75.5,
       "fair_price_american": -253,
       "outcomes": [
         {
-          "label": "Jacksonville Jaguars ML",
+          "label": "Cincinnati Bengals ML",
           "prob_pct": 71.7
         },
         {
-          "label": "Washington Commanders ML",
+          "label": "Baltimore Ravens ML",
           "prob_pct": 28.3
         }
       ],
-      "context": null,
-      "rationale": "Jacksonville Jaguars is the 72% pick to win \u2014 a clear call."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Cincinnati Bengals is the 72% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T19:00:00Z",
-      "home_team": "Pittsburgh Panthers",
-      "away_team": "James Madison Dukes",
+      "game_id": "1d08c42d1c7e9e05aa7999caa59e843d",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T20:40:00Z",
+      "home_team": "Houston Rockets",
+      "away_team": "Oklahoma City Thunder",
       "market": "h2h",
-      "pick": "James Madison Dukes ML",
-      "selection": "James Madison Dukes",
+      "pick": "Houston Rockets ML",
+      "selection": "Houston Rockets",
       "point": null,
-      "prob": 0.7162,
-      "prob_pct": 71.6,
-      "confidence": 0.61,
-      "model_prob_pct": null,
-      "market_prob_pct": 71.6,
-      "fair_price_american": -252,
+      "prob": 0.7143,
+      "prob_pct": 71.4,
+      "confidence": 0.44,
+      "model_prob_pct": 57.0,
+      "market_prob_pct": 90.5,
+      "fair_price_american": -250,
       "outcomes": [
         {
-          "label": "James Madison Dukes ML",
-          "prob_pct": 71.6
+          "label": "Houston Rockets ML",
+          "prob_pct": 71.4
         },
         {
-          "label": "Pittsburgh Panthers ML",
-          "prob_pct": 28.4
+          "label": "Oklahoma City Thunder ML",
+          "prob_pct": 28.6
         }
       ],
-      "context": {
-        "notes": "ESPN: Wasabi Fenway Bowl."
-      },
-      "rationale": "James Madison Dukes is the 72% pick to win \u2014 a clear call. ESPN: Wasabi Fenway Bowl."
+      "context": null,
+      "rationale": "Houston Rockets is the 71% pick to win \u2014 a clear call."
     },
     {
       "game_id": "876cebe00ff18f156e21963b04d2db57",
@@ -439,34 +617,36 @@
       "rationale": "Expected ~0.2-point margin; BYU Cougars +17.5 is the 71% side to cover \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "f691318dc906e602eb3d1a9e565f7923",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Carolina Hurricanes",
-      "away_team": "Pittsburgh Penguins",
+      "game_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "Miami Heat",
+      "away_team": "Charlotte Hornets",
       "market": "h2h",
-      "pick": "Carolina Hurricanes ML",
-      "selection": "Carolina Hurricanes",
+      "pick": "Miami Heat ML",
+      "selection": "Miami Heat",
       "point": null,
-      "prob": 0.7063,
-      "prob_pct": 70.6,
-      "confidence": 0.56,
-      "model_prob_pct": 66.3,
-      "market_prob_pct": 76.0,
-      "fair_price_american": -241,
+      "prob": 0.7081,
+      "prob_pct": 70.8,
+      "confidence": 0.44,
+      "model_prob_pct": 65.2,
+      "market_prob_pct": 78.3,
+      "fair_price_american": -243,
       "outcomes": [
         {
-          "label": "Carolina Hurricanes ML",
-          "prob_pct": 70.6
+          "label": "Miami Heat ML",
+          "prob_pct": 70.8
         },
         {
-          "label": "Pittsburgh Penguins ML",
-          "prob_pct": 29.4
+          "label": "Charlotte Hornets ML",
+          "prob_pct": 29.2
         }
       ],
-      "context": null,
-      "rationale": "Carolina Hurricanes is the 71% pick to win \u2014 a clear call."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Miami Heat is the 71% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
       "game_id": "a510424cdc0771e98b35466d95527fb2",
@@ -499,94 +679,100 @@
       "rationale": "Expected ~0.4-point margin; Clemson Tigers +10.5 is the 71% side to cover \u2014 a clear call."
     },
     {
-      "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-01T01:15:00Z",
-      "home_team": "Cincinnati Bengals",
-      "away_team": "Baltimore Ravens",
-      "market": "h2h",
-      "pick": "Cincinnati Bengals ML",
-      "selection": "Cincinnati Bengals",
-      "point": null,
-      "prob": 0.7048,
+      "game_id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d",
+      "sport_key": "americanfootball_ncaaf",
+      "sport_title": "NCAAF",
+      "commence_time": "2026-12-29T22:30:00Z",
+      "home_team": "Clemson Tigers",
+      "away_team": "Oklahoma State Cowboys",
+      "market": "totals",
+      "pick": "Over 51",
+      "selection": "Over",
+      "point": 51.0,
+      "prob": 0.705,
       "prob_pct": 70.5,
-      "confidence": 0.63,
-      "model_prob_pct": 67.8,
-      "market_prob_pct": 74.3,
+      "confidence": 0.42,
+      "model_prob_pct": 83.9,
+      "market_prob_pct": 50.5,
       "fair_price_american": -239,
       "outcomes": [
         {
-          "label": "Cincinnati Bengals ML",
+          "label": "Over 51",
           "prob_pct": 70.5
         },
         {
-          "label": "Baltimore Ravens ML",
+          "label": "Under 51",
           "prob_pct": 29.5
         }
       ],
-      "context": null,
-      "rationale": "Cincinnati Bengals is the 70% pick to win \u2014 a clear call."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~61.9 combined points; Over 51 is the 71% call \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "a8e5bf71e712f21d9f3973c9c69023aa",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-26T23:00:00Z",
-      "home_team": "Florida Panthers",
-      "away_team": "Tampa Bay Lightning",
-      "market": "spreads",
-      "pick": "Tampa Bay Lightning +1.5",
-      "selection": "Tampa Bay Lightning",
-      "point": 1.5,
-      "prob": 0.6997,
-      "prob_pct": 70.0,
-      "confidence": 0.85,
-      "model_prob_pct": 70.3,
-      "market_prob_pct": 69.6,
-      "fair_price_american": -233,
-      "outcomes": [
-        {
-          "label": "Tampa Bay Lightning +1.5",
-          "prob_pct": 70.0
-        },
-        {
-          "label": "Florida Panthers -1.5",
-          "prob_pct": 30.0
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~0.3-point margin; Tampa Bay Lightning +1.5 is the 70% side to cover \u2014 a clear call."
-    },
-    {
-      "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+      "game_id": "c96a3e9e40569b4ed5a546dff131c61d",
       "sport_key": "americanfootball_nfl",
       "sport_title": "NFL",
-      "commence_time": "2026-12-27T01:00:00Z",
-      "home_team": "Minnesota Vikings",
+      "commence_time": "2027-01-02T21:30:00Z",
+      "home_team": "Jacksonville Jaguars",
       "away_team": "Washington Commanders",
       "market": "h2h",
-      "pick": "Minnesota Vikings ML",
-      "selection": "Minnesota Vikings",
+      "pick": "Jacksonville Jaguars ML",
+      "selection": "Jacksonville Jaguars",
       "point": null,
-      "prob": 0.6974,
-      "prob_pct": 69.7,
-      "confidence": 0.5,
-      "model_prob_pct": 65.3,
-      "market_prob_pct": 75.8,
-      "fair_price_american": -230,
+      "prob": 0.7007,
+      "prob_pct": 70.1,
+      "confidence": 0.43,
+      "model_prob_pct": 63.5,
+      "market_prob_pct": 79.2,
+      "fair_price_american": -234,
       "outcomes": [
         {
-          "label": "Minnesota Vikings ML",
-          "prob_pct": 69.7
+          "label": "Jacksonville Jaguars ML",
+          "prob_pct": 70.1
         },
         {
           "label": "Washington Commanders ML",
+          "prob_pct": 29.9
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Jacksonville Jaguars is the 70% pick to win \u2014 a clear call. ESPN: game is Final."
+    },
+    {
+      "game_id": "fd30e84081191d7299710432b3f7ca7b",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "home_team": "New York Islanders",
+      "away_team": "Ottawa Senators",
+      "market": "spreads",
+      "pick": "New York Islanders +1.5",
+      "selection": "New York Islanders",
+      "point": 1.5,
+      "prob": 0.6973,
+      "prob_pct": 69.7,
+      "confidence": 0.45,
+      "model_prob_pct": 77.8,
+      "market_prob_pct": 59.4,
+      "fair_price_american": -230,
+      "outcomes": [
+        {
+          "label": "New York Islanders +1.5",
+          "prob_pct": 69.7
+        },
+        {
+          "label": "Ottawa Senators -1.5",
           "prob_pct": 30.3
         }
       ],
-      "context": null,
-      "rationale": "Minnesota Vikings is the 70% pick to win \u2014 a clear call."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~0.2-point margin; New York Islanders +1.5 is the 70% side to cover \u2014 a clear call. ESPN: game is Final."
     },
     {
       "game_id": "a510424cdc0771e98b35466d95527fb2",
@@ -619,36 +805,68 @@
       "rationale": "Expected ~151.9 combined points; Over 140.5 is the 70% call \u2014 a clear call."
     },
     {
-      "game_id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-29T22:30:00Z",
-      "home_team": "Clemson Tigers",
-      "away_team": "Oklahoma State Cowboys",
-      "market": "totals",
-      "pick": "Over 51.5",
-      "selection": "Over",
-      "point": 51.5,
-      "prob": 0.6958,
+      "game_id": "f2e03f9b857485bb13211ee0f5eb5935",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2027-01-03T18:00:00Z",
+      "home_team": "Cleveland Browns",
+      "away_team": "Indianapolis Colts",
+      "market": "h2h",
+      "pick": "Cleveland Browns ML",
+      "selection": "Cleveland Browns",
+      "point": null,
+      "prob": 0.6966,
+      "prob_pct": 69.7,
+      "confidence": 0.64,
+      "model_prob_pct": 67.2,
+      "market_prob_pct": 73.3,
+      "fair_price_american": -230,
+      "outcomes": [
+        {
+          "label": "Cleveland Browns ML",
+          "prob_pct": 69.7
+        },
+        {
+          "label": "Indianapolis Colts ML",
+          "prob_pct": 30.3
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Cleveland Browns is the 70% pick to win \u2014 a clear call. ESPN: game is Final."
+    },
+    {
+      "game_id": "905903cb978f25e3d19378be9f4d166a",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-28T02:10:00Z",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Philadelphia 76ers",
+      "market": "h2h",
+      "pick": "Philadelphia 76ers ML",
+      "selection": "Philadelphia 76ers",
+      "point": null,
+      "prob": 0.6961,
       "prob_pct": 69.6,
-      "confidence": 0.42,
-      "model_prob_pct": 82.8,
-      "market_prob_pct": 49.9,
+      "confidence": 0.44,
+      "model_prob_pct": 64.3,
+      "market_prob_pct": 76.8,
       "fair_price_american": -229,
       "outcomes": [
         {
-          "label": "Over 51.5",
+          "label": "Philadelphia 76ers ML",
           "prob_pct": 69.6
         },
         {
-          "label": "Under 51.5",
+          "label": "Los Angeles Clippers ML",
           "prob_pct": 30.4
         }
       ],
       "context": {
         "notes": "ESPN: game is Final."
       },
-      "rationale": "Expected ~61.9 combined points; Over 51.5 is the 70% call \u2014 a clear call. ESPN: game is Final."
+      "rationale": "Philadelphia 76ers is the 70% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
       "game_id": "ed40f38985b21820efafde652ce12530",
@@ -715,36 +933,98 @@
       "rationale": "Expected ~6.2-point margin; Louisiana Tech Bulldogs +8.5 is the 69% side to cover \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "91cd365f6b05c2b79cfade8a41549b89",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-27T00:30:00Z",
-      "home_team": "UCF Knights",
-      "away_team": "Minnesota Golden Gophers",
-      "market": "totals",
-      "pick": "Over 41.5",
-      "selection": "Over",
-      "point": 41.5,
-      "prob": 0.6819,
-      "prob_pct": 68.2,
+      "game_id": "0bc6f06ce733090aebc162502efa0d7d",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "New York Knicks",
+      "away_team": "Brooklyn Nets",
+      "market": "spreads",
+      "pick": "Brooklyn Nets +10.5",
+      "selection": "Brooklyn Nets",
+      "point": 10.5,
+      "prob": 0.6828,
+      "prob_pct": 68.3,
       "confidence": 0.42,
-      "model_prob_pct": 80.4,
+      "model_prob_pct": 80.6,
       "market_prob_pct": 50.0,
-      "fair_price_american": -214,
+      "fair_price_american": -215,
       "outcomes": [
         {
-          "label": "Over 41.5",
-          "prob_pct": 68.2
+          "label": "Brooklyn Nets +10.5",
+          "prob_pct": 68.3
         },
         {
-          "label": "Under 41.5",
-          "prob_pct": 31.8
+          "label": "New York Knicks -11.5",
+          "prob_pct": 31.7
         }
       ],
       "context": {
-        "notes": "ESPN: Cactus Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "Expected ~50.9 combined points; Over 41.5 is the 68% call \u2014 a clear call. ESPN: Cactus Bowl."
+      "rationale": "Expected ~1.1-point margin; Brooklyn Nets +10.5 is the 68% side to cover \u2014 a clear call. ESPN: game is Final."
+    },
+    {
+      "game_id": "c5c7e995033853dc33d3f59eec77f0d5",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Washington Wizards",
+      "market": "spreads",
+      "pick": "Washington Wizards +11.5",
+      "selection": "Washington Wizards",
+      "point": 11.5,
+      "prob": 0.6813,
+      "prob_pct": 68.1,
+      "confidence": 0.43,
+      "model_prob_pct": 81.3,
+      "market_prob_pct": 49.3,
+      "fair_price_american": -214,
+      "outcomes": [
+        {
+          "label": "Washington Wizards +11.5",
+          "prob_pct": 68.1
+        },
+        {
+          "label": "Cleveland Cavaliers -11.5",
+          "prob_pct": 31.9
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~0.8-point margin; Washington Wizards +11.5 is the 68% side to cover \u2014 a clear call. ESPN: game is Final."
+    },
+    {
+      "game_id": "1c01d567fb86e496895ccc9337c1f16f",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:00:00Z",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Jackson St Tigers",
+      "market": "totals",
+      "pick": "Over 142.5",
+      "selection": "Over",
+      "point": 142.5,
+      "prob": 0.6789,
+      "prob_pct": 67.9,
+      "confidence": 0.41,
+      "model_prob_pct": 79.7,
+      "market_prob_pct": 50.0,
+      "fair_price_american": -211,
+      "outcomes": [
+        {
+          "label": "Over 142.5",
+          "prob_pct": 67.9
+        },
+        {
+          "label": "Under 142.5",
+          "prob_pct": 32.1
+        }
+      ],
+      "context": null,
+      "rationale": "Expected ~152.9 combined points; Over 142.5 is the 68% call \u2014 a clear call."
     },
     {
       "game_id": "67d842cb73300ef923959105698b63bb",
@@ -757,7 +1037,7 @@
       "pick": "Kansas City Chiefs ML",
       "selection": "Kansas City Chiefs",
       "point": null,
-      "prob": 0.6783,
+      "prob": 0.6782,
       "prob_pct": 67.8,
       "confidence": 0.44,
       "model_prob_pct": 58.7,
@@ -777,66 +1057,6 @@
       "rationale": "Kansas City Chiefs is the 68% pick to win \u2014 a clear call."
     },
     {
-      "game_id": "f2e03f9b857485bb13211ee0f5eb5935",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-03T18:00:00Z",
-      "home_team": "Cleveland Browns",
-      "away_team": "Indianapolis Colts",
-      "market": "h2h",
-      "pick": "Cleveland Browns ML",
-      "selection": "Cleveland Browns",
-      "point": null,
-      "prob": 0.6776,
-      "prob_pct": 67.8,
-      "confidence": 0.71,
-      "model_prob_pct": 66.0,
-      "market_prob_pct": 70.2,
-      "fair_price_american": -210,
-      "outcomes": [
-        {
-          "label": "Cleveland Browns ML",
-          "prob_pct": 67.8
-        },
-        {
-          "label": "Indianapolis Colts ML",
-          "prob_pct": 32.2
-        }
-      ],
-      "context": null,
-      "rationale": "Cleveland Browns is the 68% pick to win \u2014 a clear call."
-    },
-    {
-      "game_id": "70b95f3850ff4ba8618fb4864097e523",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Buffalo Sabres",
-      "away_team": "New Jersey Devils",
-      "market": "spreads",
-      "pick": "Buffalo Sabres +1.5",
-      "selection": "Buffalo Sabres",
-      "point": 1.5,
-      "prob": 0.6731,
-      "prob_pct": 67.3,
-      "confidence": 0.8,
-      "model_prob_pct": 68.4,
-      "market_prob_pct": 65.9,
-      "fair_price_american": -206,
-      "outcomes": [
-        {
-          "label": "Buffalo Sabres +1.5",
-          "prob_pct": 67.3
-        },
-        {
-          "label": "New Jersey Devils -1.5",
-          "prob_pct": 32.7
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~0.4-point margin; Buffalo Sabres +1.5 is the 67% side to cover \u2014 a clear call."
-    },
-    {
       "game_id": "876cebe00ff18f156e21963b04d2db57",
       "sport_key": "americanfootball_ncaaf",
       "sport_title": "NCAAF",
@@ -847,7 +1067,7 @@
       "pick": "Georgia Bulldogs ML",
       "selection": "Georgia Bulldogs",
       "point": null,
-      "prob": 0.6713,
+      "prob": 0.6714,
       "prob_pct": 67.1,
       "confidence": 0.44,
       "model_prob_pct": 50.4,
@@ -879,54 +1099,24 @@
       "pick": "Detroit Lions ML",
       "selection": "Detroit Lions",
       "point": null,
-      "prob": 0.6696,
-      "prob_pct": 67.0,
-      "confidence": 0.61,
+      "prob": 0.6712,
+      "prob_pct": 67.1,
+      "confidence": 0.6,
       "model_prob_pct": 63.6,
-      "market_prob_pct": 71.4,
-      "fair_price_american": -203,
+      "market_prob_pct": 71.7,
+      "fair_price_american": -204,
       "outcomes": [
         {
           "label": "Detroit Lions ML",
-          "prob_pct": 67.0
+          "prob_pct": 67.1
         },
         {
           "label": "New York Giants ML",
-          "prob_pct": 33.0
+          "prob_pct": 32.9
         }
       ],
       "context": null,
       "rationale": "Detroit Lions is the 67% pick to win \u2014 a clear call."
-    },
-    {
-      "game_id": "9309de3312832381732f0c61d63dbf50",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-26T20:40:00Z",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Charlotte Hornets",
-      "market": "h2h",
-      "pick": "Atlanta Hawks ML",
-      "selection": "Atlanta Hawks",
-      "point": null,
-      "prob": 0.6692,
-      "prob_pct": 66.9,
-      "confidence": 0.79,
-      "model_prob_pct": 68.3,
-      "market_prob_pct": 65.2,
-      "fair_price_american": -202,
-      "outcomes": [
-        {
-          "label": "Atlanta Hawks ML",
-          "prob_pct": 66.9
-        },
-        {
-          "label": "Charlotte Hornets ML",
-          "prob_pct": 33.1
-        }
-      ],
-      "context": null,
-      "rationale": "Atlanta Hawks is the 67% pick to win \u2014 a clear call."
     },
     {
       "game_id": "366e07cb355b054b5747aa173e789f93",
@@ -939,11 +1129,11 @@
       "pick": "Notre Dame Fighting Irish ML",
       "selection": "Notre Dame Fighting Irish",
       "point": null,
-      "prob": 0.6687,
+      "prob": 0.6686,
       "prob_pct": 66.9,
       "confidence": 0.44,
       "model_prob_pct": 58.1,
-      "market_prob_pct": 78.4,
+      "market_prob_pct": 78.7,
       "fair_price_american": -202,
       "outcomes": [
         {
@@ -961,6 +1151,100 @@
       "rationale": "Notre Dame Fighting Irish is the 67% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
+      "game_id": "183d00f3b95fd677662f3e82848834a2",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "home_team": "New Jersey Devils",
+      "away_team": "Boston Bruins",
+      "market": "h2h",
+      "pick": "New Jersey Devils ML",
+      "selection": "New Jersey Devils",
+      "point": null,
+      "prob": 0.6676,
+      "prob_pct": 66.8,
+      "confidence": 0.8,
+      "model_prob_pct": 68.1,
+      "market_prob_pct": 65.1,
+      "fair_price_american": -201,
+      "outcomes": [
+        {
+          "label": "New Jersey Devils ML",
+          "prob_pct": 66.8
+        },
+        {
+          "label": "Boston Bruins ML",
+          "prob_pct": 33.2
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "New Jersey Devils is the 67% pick to win \u2014 a clear call. ESPN: game is Final."
+    },
+    {
+      "game_id": "300f25965fc41a09de342864c6acebca",
+      "sport_key": "americanfootball_ncaaf",
+      "sport_title": "NCAAF",
+      "commence_time": "2026-12-28T22:00:00Z",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Duke Blue Devils",
+      "market": "h2h",
+      "pick": "Arizona Wildcats ML",
+      "selection": "Arizona Wildcats",
+      "point": null,
+      "prob": 0.6664,
+      "prob_pct": 66.6,
+      "confidence": 0.67,
+      "model_prob_pct": 64.0,
+      "market_prob_pct": 70.1,
+      "fair_price_american": -200,
+      "outcomes": [
+        {
+          "label": "Arizona Wildcats ML",
+          "prob_pct": 66.6
+        },
+        {
+          "label": "Duke Blue Devils ML",
+          "prob_pct": 33.4
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Arizona Wildcats is the 67% pick to win \u2014 a clear call. ESPN: game is Final."
+    },
+    {
+      "game_id": "1e8d56ec5f70293f01479836b0851ced",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-27T20:10:00Z",
+      "home_team": "Chicago Blackhawks",
+      "away_team": "Philadelphia Flyers",
+      "market": "spreads",
+      "pick": "Chicago Blackhawks +1.5",
+      "selection": "Chicago Blackhawks",
+      "point": 1.5,
+      "prob": 0.6651,
+      "prob_pct": 66.5,
+      "confidence": 0.82,
+      "model_prob_pct": 67.5,
+      "market_prob_pct": 65.2,
+      "fair_price_american": -199,
+      "outcomes": [
+        {
+          "label": "Chicago Blackhawks +1.5",
+          "prob_pct": 66.5
+        },
+        {
+          "label": "Philadelphia Flyers -1.5",
+          "prob_pct": 33.5
+        }
+      ],
+      "context": null,
+      "rationale": "Expected ~0.5-point margin; Chicago Blackhawks +1.5 is the 67% side to cover \u2014 a clear call."
+    },
+    {
       "game_id": "bf2ce709283431569460ec0071bc947b",
       "sport_key": "americanfootball_ncaaf",
       "sport_title": "NCAAF",
@@ -971,58 +1255,26 @@
       "pick": "Over 49.5",
       "selection": "Over",
       "point": 49.5,
-      "prob": 0.6656,
-      "prob_pct": 66.6,
+      "prob": 0.6651,
+      "prob_pct": 66.5,
       "confidence": 0.42,
       "model_prob_pct": 77.5,
-      "market_prob_pct": 50.3,
+      "market_prob_pct": 50.1,
       "fair_price_american": -199,
       "outcomes": [
         {
           "label": "Over 49.5",
-          "prob_pct": 66.6
+          "prob_pct": 66.5
         },
         {
           "label": "Under 49.5",
-          "prob_pct": 33.4
+          "prob_pct": 33.5
         }
       ],
       "context": {
         "notes": "ESPN: Pop-Tarts Bowl."
       },
       "rationale": "Expected ~57.8 combined points; Over 49.5 is the 67% call \u2014 a clear call. ESPN: Pop-Tarts Bowl."
-    },
-    {
-      "game_id": "d9a186d988a3ede2a33e504f4890fe52",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-03T18:00:00Z",
-      "home_team": "Miami Dolphins",
-      "away_team": "Buffalo Bills",
-      "market": "spreads",
-      "pick": "Miami Dolphins +16.5",
-      "selection": "Miami Dolphins",
-      "point": 16.5,
-      "prob": 0.6636,
-      "prob_pct": 66.4,
-      "confidence": 0.41,
-      "model_prob_pct": 76.3,
-      "market_prob_pct": 51.2,
-      "fair_price_american": -197,
-      "outcomes": [
-        {
-          "label": "Miami Dolphins +16.5",
-          "prob_pct": 66.4
-        },
-        {
-          "label": "Buffalo Bills -16.5",
-          "prob_pct": 33.6
-        }
-      ],
-      "context": {
-        "notes": "ESPN: game is Final."
-      },
-      "rationale": "Expected ~6.8-point margin; Miami Dolphins +16.5 is the 66% side to cover \u2014 a clear call. ESPN: game is Final."
     },
     {
       "game_id": "962916610bbe937795f6f29a51d87d11",
@@ -1057,6 +1309,38 @@
       "rationale": "Expected ~52.4 combined points; Over 44.5 is the 66% call \u2014 a clear call. ESPN: game is Final."
     },
     {
+      "game_id": "169054107e05e46cd457492d878e90fe",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-28T01:10:00Z",
+      "home_team": "Denver Nuggets",
+      "away_team": "Indiana Pacers",
+      "market": "spreads",
+      "pick": "Indiana Pacers +9.5",
+      "selection": "Indiana Pacers",
+      "point": 9.5,
+      "prob": 0.6631,
+      "prob_pct": 66.3,
+      "confidence": 0.42,
+      "model_prob_pct": 77.9,
+      "market_prob_pct": 49.5,
+      "fair_price_american": -197,
+      "outcomes": [
+        {
+          "label": "Indiana Pacers +9.5",
+          "prob_pct": 66.3
+        },
+        {
+          "label": "Denver Nuggets -10",
+          "prob_pct": 33.7
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~0.8-point margin; Indiana Pacers +9.5 is the 66% side to cover \u2014 a clear call. ESPN: game is Final."
+    },
+    {
       "game_id": "a9323f3671761db3d8268f78f341cfd1",
       "sport_key": "americanfootball_ncaaf",
       "sport_title": "NCAAF",
@@ -1089,34 +1373,98 @@
       "rationale": "Expected ~3.8-point margin; Utah Utes +7.5 is the 66% side to cover \u2014 a clear call. ESPN: College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl."
     },
     {
-      "game_id": "7188f7b47ab2edcafc4395f30da31e56",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Minnesota Wild",
-      "away_team": "Winnipeg Jets",
-      "market": "h2h",
-      "pick": "Minnesota Wild ML",
-      "selection": "Minnesota Wild",
-      "point": null,
-      "prob": 0.6611,
+      "game_id": "d9a186d988a3ede2a33e504f4890fe52",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2027-01-03T18:00:00Z",
+      "home_team": "Miami Dolphins",
+      "away_team": "Buffalo Bills",
+      "market": "spreads",
+      "pick": "Miami Dolphins +16.5",
+      "selection": "Miami Dolphins",
+      "point": 16.5,
+      "prob": 0.6613,
       "prob_pct": 66.1,
-      "confidence": 0.86,
-      "model_prob_pct": 66.8,
-      "market_prob_pct": 65.3,
+      "confidence": 0.41,
+      "model_prob_pct": 76.3,
+      "market_prob_pct": 50.6,
       "fair_price_american": -195,
       "outcomes": [
         {
-          "label": "Minnesota Wild ML",
+          "label": "Miami Dolphins +16.5",
           "prob_pct": 66.1
         },
         {
-          "label": "Winnipeg Jets ML",
+          "label": "Buffalo Bills -16.5",
+          "prob_pct": 33.9
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~6.8-point margin; Miami Dolphins +16.5 is the 66% side to cover \u2014 a clear call. ESPN: game is Final."
+    },
+    {
+      "game_id": "0bc6f06ce733090aebc162502efa0d7d",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "New York Knicks",
+      "away_team": "Brooklyn Nets",
+      "market": "h2h",
+      "pick": "New York Knicks ML",
+      "selection": "New York Knicks",
+      "point": null,
+      "prob": 0.6613,
+      "prob_pct": 66.1,
+      "confidence": 0.44,
+      "model_prob_pct": 53.7,
+      "market_prob_pct": 82.8,
+      "fair_price_american": -195,
+      "outcomes": [
+        {
+          "label": "New York Knicks ML",
+          "prob_pct": 66.1
+        },
+        {
+          "label": "Brooklyn Nets ML",
+          "prob_pct": 33.9
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "New York Knicks is the 66% pick to win \u2014 a clear call. ESPN: game is Final."
+    },
+    {
+      "game_id": "903eac20c92f817eacf35a864df3740e",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-28T01:10:00Z",
+      "home_team": "Anaheim Ducks",
+      "away_team": "Colorado Avalanche",
+      "market": "spreads",
+      "pick": "Anaheim Ducks +1.5",
+      "selection": "Anaheim Ducks",
+      "point": 1.5,
+      "prob": 0.6613,
+      "prob_pct": 66.1,
+      "confidence": 0.52,
+      "model_prob_pct": 70.8,
+      "market_prob_pct": 60.2,
+      "fair_price_american": -195,
+      "outcomes": [
+        {
+          "label": "Anaheim Ducks +1.5",
+          "prob_pct": 66.1
+        },
+        {
+          "label": "Colorado Avalanche -1.5",
           "prob_pct": 33.9
         }
       ],
       "context": null,
-      "rationale": "Minnesota Wild is the 66% pick to win \u2014 a clear call."
+      "rationale": "Expected ~0.3-point margin; Anaheim Ducks +1.5 is the 66% side to cover \u2014 a clear call."
     },
     {
       "game_id": "e3fbd4373e1cad4764c4b085cf0edcd4",
@@ -1151,96 +1499,126 @@
       "rationale": "Georgia Bulldogs is the 66% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "f691318dc906e602eb3d1a9e565f7923",
+      "game_id": "355849e1e3a022cc75735a884a18499e",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Carolina Hurricanes",
-      "away_team": "Pittsburgh Penguins",
+      "commence_time": "2026-12-27T22:10:00Z",
+      "home_team": "St Louis Blues",
+      "away_team": "New York Rangers",
       "market": "spreads",
-      "pick": "Pittsburgh Penguins +1.5",
-      "selection": "Pittsburgh Penguins",
+      "pick": "New York Rangers +1.5",
+      "selection": "New York Rangers",
       "point": 1.5,
-      "prob": 0.6565,
-      "prob_pct": 65.6,
-      "confidence": 0.43,
-      "model_prob_pct": 76.3,
-      "market_prob_pct": 50.9,
+      "prob": 0.6569,
+      "prob_pct": 65.7,
+      "confidence": 0.72,
+      "model_prob_pct": 63.8,
+      "market_prob_pct": 68.2,
       "fair_price_american": -191,
       "outcomes": [
         {
-          "label": "Pittsburgh Penguins +1.5",
-          "prob_pct": 65.6
+          "label": "New York Rangers +1.5",
+          "prob_pct": 65.7
         },
         {
-          "label": "Carolina Hurricanes -2.5",
-          "prob_pct": 34.4
+          "label": "St Louis Blues -1.5",
+          "prob_pct": 34.3
         }
       ],
       "context": null,
-      "rationale": "Expected ~0.9-point margin; Pittsburgh Penguins +1.5 is the 66% side to cover \u2014 a clear call."
+      "rationale": "Expected ~0.7-point margin; New York Rangers +1.5 is the 66% side to cover \u2014 a clear call."
     },
     {
-      "game_id": "2e4a59a16f781cbe48729602229c826b",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-30T20:00:00Z",
-      "home_team": "Kentucky Wildcats",
-      "away_team": "Penn State Nittany Lions",
-      "market": "totals",
-      "pick": "Over 45",
-      "selection": "Over",
-      "point": 45.0,
-      "prob": 0.6562,
-      "prob_pct": 65.6,
-      "confidence": 0.41,
-      "model_prob_pct": 75.9,
-      "market_prob_pct": 50.0,
-      "fair_price_american": -191,
+      "game_id": "c5c7e995033853dc33d3f59eec77f0d5",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Washington Wizards",
+      "market": "h2h",
+      "pick": "Cleveland Cavaliers ML",
+      "selection": "Cleveland Cavaliers",
+      "point": null,
+      "prob": 0.6548,
+      "prob_pct": 65.5,
+      "confidence": 0.44,
+      "model_prob_pct": 52.7,
+      "market_prob_pct": 82.7,
+      "fair_price_american": -190,
       "outcomes": [
         {
-          "label": "Over 45",
-          "prob_pct": 65.6
+          "label": "Cleveland Cavaliers ML",
+          "prob_pct": 65.5
         },
         {
-          "label": "Under 45",
-          "prob_pct": 34.4
+          "label": "Washington Wizards ML",
+          "prob_pct": 34.5
         }
       ],
       "context": {
-        "notes": "ESPN: Bad Boy Mowers Pinstripe Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "Expected ~52.8 combined points; Over 45 is the 66% call \u2014 a clear call. ESPN: Bad Boy Mowers Pinstripe Bowl."
+      "rationale": "Cleveland Cavaliers is the 65% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "ca8982dccb6c3ae01525800317287f02",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2026-12-26T21:30:00Z",
-      "home_team": "Indianapolis Colts",
-      "away_team": "Cincinnati Bengals",
-      "market": "h2h",
-      "pick": "Cincinnati Bengals ML",
-      "selection": "Cincinnati Bengals",
-      "point": null,
-      "prob": 0.6533,
-      "prob_pct": 65.3,
-      "confidence": 0.43,
-      "model_prob_pct": 55.0,
-      "market_prob_pct": 79.6,
+      "game_id": "1d08c42d1c7e9e05aa7999caa59e843d",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T20:40:00Z",
+      "home_team": "Houston Rockets",
+      "away_team": "Oklahoma City Thunder",
+      "market": "totals",
+      "pick": "Over 217.5",
+      "selection": "Over",
+      "point": 217.5,
+      "prob": 0.6524,
+      "prob_pct": 65.2,
+      "confidence": 0.42,
+      "model_prob_pct": 75.4,
+      "market_prob_pct": 50.5,
       "fair_price_american": -188,
       "outcomes": [
         {
-          "label": "Cincinnati Bengals ML",
-          "prob_pct": 65.3
+          "label": "Over 217.5",
+          "prob_pct": 65.2
         },
         {
-          "label": "Indianapolis Colts ML",
-          "prob_pct": 34.7
+          "label": "Under 217.5",
+          "prob_pct": 34.8
         }
       ],
       "context": null,
-      "rationale": "Cincinnati Bengals is the 65% pick to win \u2014 a clear call."
+      "rationale": "Expected ~228.8 combined points; Over 217.5 is the 65% call \u2014 a clear call."
+    },
+    {
+      "game_id": "8fd00347b6d77ce384d83cba814430d7",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2026-12-27T18:00:00Z",
+      "home_team": "New Orleans Saints",
+      "away_team": "Arizona Cardinals",
+      "market": "h2h",
+      "pick": "New Orleans Saints ML",
+      "selection": "New Orleans Saints",
+      "point": null,
+      "prob": 0.6508,
+      "prob_pct": 65.1,
+      "confidence": 0.44,
+      "model_prob_pct": 57.9,
+      "market_prob_pct": 74.5,
+      "fair_price_american": -186,
+      "outcomes": [
+        {
+          "label": "New Orleans Saints ML",
+          "prob_pct": 65.1
+        },
+        {
+          "label": "Arizona Cardinals ML",
+          "prob_pct": 34.9
+        }
+      ],
+      "context": null,
+      "rationale": "New Orleans Saints is the 65% pick to win \u2014 a clear call."
     },
     {
       "game_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
@@ -1275,6 +1653,38 @@
       "rationale": "LSU Tigers is the 65% pick to win \u2014 a clear call. ESPN: Pop-Tarts Bowl."
     },
     {
+      "game_id": "2e4a59a16f781cbe48729602229c826b",
+      "sport_key": "americanfootball_ncaaf",
+      "sport_title": "NCAAF",
+      "commence_time": "2026-12-30T20:00:00Z",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Penn State Nittany Lions",
+      "market": "totals",
+      "pick": "Over 45",
+      "selection": "Over",
+      "point": 45.0,
+      "prob": 0.6492,
+      "prob_pct": 64.9,
+      "confidence": 0.42,
+      "model_prob_pct": 75.0,
+      "market_prob_pct": 50.0,
+      "fair_price_american": -185,
+      "outcomes": [
+        {
+          "label": "Over 45",
+          "prob_pct": 64.9
+        },
+        {
+          "label": "Under 45",
+          "prob_pct": 35.1
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~52.4 combined points; Over 45 is the 65% call \u2014 a clear call. ESPN: game is Final."
+    },
+    {
       "game_id": "962916610bbe937795f6f29a51d87d11",
       "sport_key": "americanfootball_ncaaf",
       "sport_title": "NCAAF",
@@ -1307,36 +1717,36 @@
       "rationale": "Georgia Bulldogs is the 65% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "300f25965fc41a09de342864c6acebca",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-28T22:00:00Z",
-      "home_team": "Arizona Wildcats",
-      "away_team": "Duke Blue Devils",
+      "game_id": "f6dae664b09deb354075b57032fdf18c",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "home_team": "San Antonio Spurs",
+      "away_team": "Atlanta Hawks",
       "market": "h2h",
-      "pick": "Arizona Wildcats ML",
-      "selection": "Arizona Wildcats",
+      "pick": "San Antonio Spurs ML",
+      "selection": "San Antonio Spurs",
       "point": null,
-      "prob": 0.6444,
-      "prob_pct": 64.4,
-      "confidence": 0.78,
-      "model_prob_pct": 62.9,
-      "market_prob_pct": 66.4,
-      "fair_price_american": -181,
+      "prob": 0.6467,
+      "prob_pct": 64.7,
+      "confidence": 0.67,
+      "model_prob_pct": 62.0,
+      "market_prob_pct": 68.1,
+      "fair_price_american": -183,
       "outcomes": [
         {
-          "label": "Arizona Wildcats ML",
-          "prob_pct": 64.4
+          "label": "San Antonio Spurs ML",
+          "prob_pct": 64.7
         },
         {
-          "label": "Duke Blue Devils ML",
-          "prob_pct": 35.6
+          "label": "Atlanta Hawks ML",
+          "prob_pct": 35.3
         }
       ],
       "context": {
-        "notes": "ESPN: Bad Boy Mowers Pinstripe Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "Arizona Wildcats is the 64% pick to win \u2014 a clear call. ESPN: Bad Boy Mowers Pinstripe Bowl."
+      "rationale": "San Antonio Spurs is the 65% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
       "game_id": "e3fbd4373e1cad4764c4b085cf0edcd4",
@@ -1371,34 +1781,36 @@
       "rationale": "Expected ~2.1-point margin; Wake Forest Demon Deacons +11.5 is the 64% side to cover \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T01:00:00Z",
-      "home_team": "Washington Capitals",
-      "away_team": "Columbus Blue Jackets",
-      "market": "spreads",
-      "pick": "Columbus Blue Jackets +1.5",
-      "selection": "Columbus Blue Jackets",
-      "point": 1.5,
-      "prob": 0.6439,
-      "prob_pct": 64.4,
-      "confidence": 0.57,
-      "model_prob_pct": 68.5,
-      "market_prob_pct": 59.2,
-      "fair_price_american": -181,
+      "game_id": "4ccfae94cd012a831b8e7b9fbcbe8b02",
+      "sport_key": "americanfootball_ncaaf",
+      "sport_title": "NCAAF",
+      "commence_time": "2026-12-31T19:00:00Z",
+      "home_team": "UCLA Bruins",
+      "away_team": "SMU Mustangs",
+      "market": "h2h",
+      "pick": "UCLA Bruins ML",
+      "selection": "UCLA Bruins",
+      "point": null,
+      "prob": 0.6415,
+      "prob_pct": 64.1,
+      "confidence": 0.54,
+      "model_prob_pct": 59.8,
+      "market_prob_pct": 69.7,
+      "fair_price_american": -179,
       "outcomes": [
         {
-          "label": "Columbus Blue Jackets +1.5",
-          "prob_pct": 64.4
+          "label": "UCLA Bruins ML",
+          "prob_pct": 64.1
         },
         {
-          "label": "Washington Capitals -1.5",
-          "prob_pct": 35.6
+          "label": "SMU Mustangs ML",
+          "prob_pct": 35.9
         }
       ],
-      "context": null,
-      "rationale": "Expected ~0.4-point margin; Columbus Blue Jackets +1.5 is the 64% side to cover \u2014 a clear call."
+      "context": {
+        "notes": "ESPN: Old El Paso Sun Bowl."
+      },
+      "rationale": "UCLA Bruins is the 64% pick to win \u2014 a clear call. ESPN: Old El Paso Sun Bowl."
     },
     {
       "game_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
@@ -1433,124 +1845,36 @@
       "rationale": "Expected ~45.8 combined points; Under 52.5 is the 64% call \u2014 a clear call. ESPN: Pop-Tarts Bowl."
     },
     {
-      "game_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+      "game_id": "169054107e05e46cd457492d878e90fe",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-27T03:40:00Z",
-      "home_team": "Los Angeles Clippers",
-      "away_team": "Memphis Grizzlies",
-      "market": "spreads",
-      "pick": "Los Angeles Clippers +8.5",
-      "selection": "Los Angeles Clippers",
-      "point": 8.5,
+      "commence_time": "2026-12-28T01:10:00Z",
+      "home_team": "Denver Nuggets",
+      "away_team": "Indiana Pacers",
+      "market": "h2h",
+      "pick": "Denver Nuggets ML",
+      "selection": "Denver Nuggets",
+      "point": null,
       "prob": 0.6397,
       "prob_pct": 64.0,
-      "confidence": 0.43,
-      "model_prob_pct": 74.2,
-      "market_prob_pct": 49.3,
+      "confidence": 0.44,
+      "model_prob_pct": 52.6,
+      "market_prob_pct": 79.2,
       "fair_price_american": -178,
       "outcomes": [
         {
-          "label": "Los Angeles Clippers +8.5",
+          "label": "Denver Nuggets ML",
           "prob_pct": 64.0
         },
         {
-          "label": "Memphis Grizzlies -8.5",
+          "label": "Indiana Pacers ML",
           "prob_pct": 36.0
         }
       ],
-      "context": null,
-      "rationale": "Expected ~0.7-point margin; Los Angeles Clippers +8.5 is the 64% side to cover \u2014 a clear call."
-    },
-    {
-      "game_id": "8fd00347b6d77ce384d83cba814430d7",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2026-12-27T18:00:00Z",
-      "home_team": "New Orleans Saints",
-      "away_team": "Arizona Cardinals",
-      "market": "h2h",
-      "pick": "New Orleans Saints ML",
-      "selection": "New Orleans Saints",
-      "point": null,
-      "prob": 0.6393,
-      "prob_pct": 63.9,
-      "confidence": 0.44,
-      "model_prob_pct": 57.9,
-      "market_prob_pct": 71.9,
-      "fair_price_american": -177,
-      "outcomes": [
-        {
-          "label": "New Orleans Saints ML",
-          "prob_pct": 63.9
-        },
-        {
-          "label": "Arizona Cardinals ML",
-          "prob_pct": 36.1
-        }
-      ],
-      "context": null,
-      "rationale": "New Orleans Saints is the 64% pick to win \u2014 a clear call."
-    },
-    {
-      "game_id": "62a4b244f1e462dd282a30f5a2bf255d",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Nashville Predators",
-      "away_team": "Detroit Red Wings",
-      "market": "spreads",
-      "pick": "Detroit Red Wings +1.5",
-      "selection": "Detroit Red Wings",
-      "point": 1.5,
-      "prob": 0.6392,
-      "prob_pct": 63.9,
-      "confidence": 0.77,
-      "model_prob_pct": 62.4,
-      "market_prob_pct": 65.9,
-      "fair_price_american": -177,
-      "outcomes": [
-        {
-          "label": "Detroit Red Wings +1.5",
-          "prob_pct": 63.9
-        },
-        {
-          "label": "Nashville Predators -1.5",
-          "prob_pct": 36.1
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~0.8-point margin; Detroit Red Wings +1.5 is the 64% side to cover \u2014 a clear call."
-    },
-    {
-      "game_id": "9128196a21d38371bc9caae9e2b5c446",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Montr\u00e9al Canadiens",
-      "away_team": "Toronto Maple Leafs",
-      "market": "spreads",
-      "pick": "Toronto Maple Leafs +1.5",
-      "selection": "Toronto Maple Leafs",
-      "point": 1.5,
-      "prob": 0.6391,
-      "prob_pct": 63.9,
-      "confidence": 0.65,
-      "model_prob_pct": 67.0,
-      "market_prob_pct": 60.0,
-      "fair_price_american": -177,
-      "outcomes": [
-        {
-          "label": "Toronto Maple Leafs +1.5",
-          "prob_pct": 63.9
-        },
-        {
-          "label": "Montr\u00e9al Canadiens -1.5",
-          "prob_pct": 36.1
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~0.5-point margin; Toronto Maple Leafs +1.5 is the 64% side to cover \u2014 a clear call."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Denver Nuggets is the 64% pick to win \u2014 a clear call. ESPN: game is Final."
     },
     {
       "game_id": "a510424cdc0771e98b35466d95527fb2",
@@ -1625,7 +1949,7 @@
       "pick": "Over 39",
       "selection": "Over",
       "point": 39.0,
-      "prob": 0.6345,
+      "prob": 0.6351,
       "prob_pct": 63.5,
       "confidence": 0.41,
       "model_prob_pct": 72.3,
@@ -1644,7 +1968,7 @@
       "context": {
         "notes": "ESPN: game is Final."
       },
-      "rationale": "Expected ~44.8 combined points; Over 39 is the 63% call \u2014 a clear call. ESPN: game is Final."
+      "rationale": "Expected ~44.8 combined points; Over 39 is the 64% call \u2014 a clear call. ESPN: game is Final."
     },
     {
       "game_id": "bf2ce709283431569460ec0071bc947b",
@@ -1657,302 +1981,26 @@
       "pick": "Auburn Tigers ML",
       "selection": "Auburn Tigers",
       "point": null,
-      "prob": 0.6335,
-      "prob_pct": 63.4,
+      "prob": 0.6349,
+      "prob_pct": 63.5,
       "confidence": 0.44,
       "model_prob_pct": 57.0,
-      "market_prob_pct": 71.8,
-      "fair_price_american": -173,
+      "market_prob_pct": 72.3,
+      "fair_price_american": -174,
       "outcomes": [
         {
           "label": "Auburn Tigers ML",
-          "prob_pct": 63.4
+          "prob_pct": 63.5
         },
         {
           "label": "Louisville Cardinals ML",
-          "prob_pct": 36.6
+          "prob_pct": 36.5
         }
       ],
       "context": {
         "notes": "ESPN: Pop-Tarts Bowl."
       },
       "rationale": "Auburn Tigers is the 63% pick to win \u2014 a clear call. ESPN: Pop-Tarts Bowl."
-    },
-    {
-      "game_id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2027-01-15T00:30:00Z",
-      "home_team": "Texas Longhorns",
-      "away_team": "BYU Cougars",
-      "market": "totals",
-      "pick": "Over 44.5",
-      "selection": "Over",
-      "point": 44.5,
-      "prob": 0.6316,
-      "prob_pct": 63.2,
-      "confidence": 0.41,
-      "model_prob_pct": 71.7,
-      "market_prob_pct": 50.0,
-      "fair_price_american": -171,
-      "outcomes": [
-        {
-          "label": "Over 44.5",
-          "prob_pct": 63.2
-        },
-        {
-          "label": "Under 44.5",
-          "prob_pct": 36.8
-        }
-      ],
-      "context": {
-        "notes": "ESPN: game is Final."
-      },
-      "rationale": "Expected ~50.8 combined points; Over 44.5 is the 63% call \u2014 a clear call. ESPN: game is Final."
-    },
-    {
-      "game_id": "68a4f15bd92b2fba6805710e62db9180",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T22:30:00Z",
-      "home_team": "Central Michigan Chippewas",
-      "away_team": "Marshall Thundering Herd",
-      "market": "h2h",
-      "pick": "Marshall Thundering Herd ML",
-      "selection": "Marshall Thundering Herd",
-      "point": null,
-      "prob": 0.6275,
-      "prob_pct": 62.8,
-      "confidence": 0.64,
-      "model_prob_pct": null,
-      "market_prob_pct": 62.8,
-      "fair_price_american": -168,
-      "outcomes": [
-        {
-          "label": "Marshall Thundering Herd ML",
-          "prob_pct": 62.8
-        },
-        {
-          "label": "Central Michigan Chippewas ML",
-          "prob_pct": 37.2
-        }
-      ],
-      "context": {
-        "notes": "ESPN: 68 Ventures Bowl."
-      },
-      "rationale": "Marshall Thundering Herd is the 63% pick to win \u2014 a clear call. ESPN: 68 Ventures Bowl."
-    },
-    {
-      "game_id": "3301eda55963f5f3b07831c63daf38c8",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-27T01:10:00Z",
-      "home_team": "Chicago Bulls",
-      "away_team": "Detroit Pistons",
-      "market": "spreads",
-      "pick": "Chicago Bulls +3.5",
-      "selection": "Chicago Bulls",
-      "point": 3.5,
-      "prob": 0.6271,
-      "prob_pct": 62.7,
-      "confidence": 0.43,
-      "model_prob_pct": 71.7,
-      "market_prob_pct": 49.9,
-      "fair_price_american": -168,
-      "outcomes": [
-        {
-          "label": "Chicago Bulls +3.5",
-          "prob_pct": 62.7
-        },
-        {
-          "label": "Detroit Pistons -3.5",
-          "prob_pct": 37.3
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~3.4-point margin; Chicago Bulls +3.5 is the 63% side to cover \u2014 a clear call."
-    },
-    {
-      "game_id": "20565efdaf22f0c9642cd9ff2475a188",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T03:00:00Z",
-      "home_team": "Calgary Flames",
-      "away_team": "Vancouver Canucks",
-      "market": "spreads",
-      "pick": "Vancouver Canucks +1.5",
-      "selection": "Vancouver Canucks",
-      "point": 1.5,
-      "prob": 0.6257,
-      "prob_pct": 62.6,
-      "confidence": 0.75,
-      "model_prob_pct": 64.5,
-      "market_prob_pct": 60.1,
-      "fair_price_american": -167,
-      "outcomes": [
-        {
-          "label": "Vancouver Canucks +1.5",
-          "prob_pct": 62.6
-        },
-        {
-          "label": "Calgary Flames -1.5",
-          "prob_pct": 37.4
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~0.7-point margin; Vancouver Canucks +1.5 is the 63% side to cover \u2014 a clear call."
-    },
-    {
-      "game_id": "ca8982dccb6c3ae01525800317287f02",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2026-12-26T21:30:00Z",
-      "home_team": "Indianapolis Colts",
-      "away_team": "Cincinnati Bengals",
-      "market": "totals",
-      "pick": "Under 53",
-      "selection": "Under",
-      "point": 53.0,
-      "prob": 0.6252,
-      "prob_pct": 62.5,
-      "confidence": 0.42,
-      "model_prob_pct": 71.8,
-      "market_prob_pct": 49.0,
-      "fair_price_american": -167,
-      "outcomes": [
-        {
-          "label": "Under 53",
-          "prob_pct": 62.5
-        },
-        {
-          "label": "Over 53",
-          "prob_pct": 37.5
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~47.4 combined points; Under 53 is the 63% call \u2014 a clear call."
-    },
-    {
-      "game_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-27T00:10:00Z",
-      "home_team": "Orlando Magic",
-      "away_team": "Toronto Raptors",
-      "market": "h2h",
-      "pick": "Orlando Magic ML",
-      "selection": "Orlando Magic",
-      "point": null,
-      "prob": 0.6249,
-      "prob_pct": 62.5,
-      "confidence": 0.76,
-      "model_prob_pct": 64.3,
-      "market_prob_pct": 60.2,
-      "fair_price_american": -167,
-      "outcomes": [
-        {
-          "label": "Orlando Magic ML",
-          "prob_pct": 62.5
-        },
-        {
-          "label": "Toronto Raptors ML",
-          "prob_pct": 37.5
-        }
-      ],
-      "context": null,
-      "rationale": "Orlando Magic is the 62% pick to win \u2014 a clear call."
-    },
-    {
-      "game_id": "ab2c8ee57af001c27ae4db05e15e3b00",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-27T03:40:00Z",
-      "home_team": "Los Angeles Clippers",
-      "away_team": "Memphis Grizzlies",
-      "market": "h2h",
-      "pick": "Memphis Grizzlies ML",
-      "selection": "Memphis Grizzlies",
-      "point": null,
-      "prob": 0.6246,
-      "prob_pct": 62.5,
-      "confidence": 0.44,
-      "model_prob_pct": 52.4,
-      "market_prob_pct": 75.8,
-      "fair_price_american": -166,
-      "outcomes": [
-        {
-          "label": "Memphis Grizzlies ML",
-          "prob_pct": 62.5
-        },
-        {
-          "label": "Los Angeles Clippers ML",
-          "prob_pct": 37.5
-        }
-      ],
-      "context": null,
-      "rationale": "Memphis Grizzlies is the 62% pick to win \u2014 a clear call."
-    },
-    {
-      "game_id": "20565efdaf22f0c9642cd9ff2475a188",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T03:00:00Z",
-      "home_team": "Calgary Flames",
-      "away_team": "Vancouver Canucks",
-      "market": "h2h",
-      "pick": "Calgary Flames ML",
-      "selection": "Calgary Flames",
-      "point": null,
-      "prob": 0.6216,
-      "prob_pct": 62.2,
-      "confidence": 0.91,
-      "model_prob_pct": 62.1,
-      "market_prob_pct": 62.2,
-      "fair_price_american": -164,
-      "outcomes": [
-        {
-          "label": "Calgary Flames ML",
-          "prob_pct": 62.2
-        },
-        {
-          "label": "Vancouver Canucks ML",
-          "prob_pct": 37.8
-        }
-      ],
-      "context": null,
-      "rationale": "Calgary Flames is the 62% pick to win \u2014 a clear call."
-    },
-    {
-      "game_id": "300f25965fc41a09de342864c6acebca",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-28T22:00:00Z",
-      "home_team": "Arizona Wildcats",
-      "away_team": "Duke Blue Devils",
-      "market": "totals",
-      "pick": "Over 51",
-      "selection": "Over",
-      "point": 51.0,
-      "prob": 0.6154,
-      "prob_pct": 61.5,
-      "confidence": 0.42,
-      "model_prob_pct": 68.9,
-      "market_prob_pct": 50.5,
-      "fair_price_american": -160,
-      "outcomes": [
-        {
-          "label": "Over 51",
-          "prob_pct": 61.5
-        },
-        {
-          "label": "Under 51",
-          "prob_pct": 38.5
-        }
-      ],
-      "context": {
-        "notes": "ESPN: Bad Boy Mowers Pinstripe Bowl."
-      },
-      "rationale": "Expected ~56.4 combined points; Over 51 is the 62% call \u2014 a clear call. ESPN: Bad Boy Mowers Pinstripe Bowl."
     },
     {
       "game_id": "962916610bbe937795f6f29a51d87d11",
@@ -1985,66 +2033,6 @@
         "notes": "ESPN: game is Final."
       },
       "rationale": "Expected ~2.0-point margin; Texas Longhorns +9.5 is the 61% side to cover \u2014 a clear call. ESPN: game is Final."
-    },
-    {
-      "game_id": "9128196a21d38371bc9caae9e2b5c446",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Montr\u00e9al Canadiens",
-      "away_team": "Toronto Maple Leafs",
-      "market": "h2h",
-      "pick": "Montr\u00e9al Canadiens ML",
-      "selection": "Montr\u00e9al Canadiens",
-      "point": null,
-      "prob": 0.6121,
-      "prob_pct": 61.2,
-      "confidence": 0.77,
-      "model_prob_pct": 59.5,
-      "market_prob_pct": 63.3,
-      "fair_price_american": -158,
-      "outcomes": [
-        {
-          "label": "Montr\u00e9al Canadiens ML",
-          "prob_pct": 61.2
-        },
-        {
-          "label": "Toronto Maple Leafs ML",
-          "prob_pct": 38.8
-        }
-      ],
-      "context": null,
-      "rationale": "Montr\u00e9al Canadiens is the 61% pick to win \u2014 a clear call."
-    },
-    {
-      "game_id": "ca8982dccb6c3ae01525800317287f02",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2026-12-26T21:30:00Z",
-      "home_team": "Indianapolis Colts",
-      "away_team": "Cincinnati Bengals",
-      "market": "spreads",
-      "pick": "Indianapolis Colts +8.5",
-      "selection": "Indianapolis Colts",
-      "point": 8.5,
-      "prob": 0.6121,
-      "prob_pct": 61.2,
-      "confidence": 0.43,
-      "model_prob_pct": 69.3,
-      "market_prob_pct": 49.9,
-      "fair_price_american": -158,
-      "outcomes": [
-        {
-          "label": "Indianapolis Colts +8.5",
-          "prob_pct": 61.2
-        },
-        {
-          "label": "Cincinnati Bengals -8.5",
-          "prob_pct": 38.8
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~1.7-point margin; Indianapolis Colts +8.5 is the 61% side to cover \u2014 a clear call."
     },
     {
       "game_id": "876cebe00ff18f156e21963b04d2db57",
@@ -2111,36 +2099,6 @@
       "rationale": "Expected ~10.0-point margin; Philadelphia Eagles +16.5 is the 61% side to cover \u2014 a clear call. ESPN: game is Final."
     },
     {
-      "game_id": "62a4b244f1e462dd282a30f5a2bf255d",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Nashville Predators",
-      "away_team": "Detroit Red Wings",
-      "market": "h2h",
-      "pick": "Nashville Predators ML",
-      "selection": "Nashville Predators",
-      "point": null,
-      "prob": 0.6102,
-      "prob_pct": 61.0,
-      "confidence": 0.65,
-      "model_prob_pct": 64.3,
-      "market_prob_pct": 57.0,
-      "fair_price_american": -157,
-      "outcomes": [
-        {
-          "label": "Nashville Predators ML",
-          "prob_pct": 61.0
-        },
-        {
-          "label": "Detroit Red Wings ML",
-          "prob_pct": 39.0
-        }
-      ],
-      "context": null,
-      "rationale": "Nashville Predators is the 61% pick to win \u2014 a clear call."
-    },
-    {
       "game_id": "8fd00347b6d77ce384d83cba814430d7",
       "sport_key": "americanfootball_nfl",
       "sport_title": "NFL",
@@ -2151,54 +2109,24 @@
       "pick": "Over 44.5",
       "selection": "Over",
       "point": 44.5,
-      "prob": 0.6093,
-      "prob_pct": 60.9,
+      "prob": 0.6102,
+      "prob_pct": 61.0,
       "confidence": 0.42,
       "model_prob_pct": 68.2,
-      "market_prob_pct": 50.2,
-      "fair_price_american": -156,
+      "market_prob_pct": 50.5,
+      "fair_price_american": -157,
       "outcomes": [
         {
           "label": "Over 44.5",
-          "prob_pct": 60.9
+          "prob_pct": 61.0
         },
         {
           "label": "Under 44.5",
-          "prob_pct": 39.1
+          "prob_pct": 39.0
         }
       ],
       "context": null,
       "rationale": "Expected ~49.1 combined points; Over 44.5 is the 61% call \u2014 a clear call."
-    },
-    {
-      "game_id": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T01:00:00Z",
-      "home_team": "Washington Capitals",
-      "away_team": "Columbus Blue Jackets",
-      "market": "h2h",
-      "pick": "Washington Capitals ML",
-      "selection": "Washington Capitals",
-      "point": null,
-      "prob": 0.6061,
-      "prob_pct": 60.6,
-      "confidence": 0.7,
-      "model_prob_pct": 57.9,
-      "market_prob_pct": 63.9,
-      "fair_price_american": -154,
-      "outcomes": [
-        {
-          "label": "Washington Capitals ML",
-          "prob_pct": 60.6
-        },
-        {
-          "label": "Columbus Blue Jackets ML",
-          "prob_pct": 39.4
-        }
-      ],
-      "context": null,
-      "rationale": "Washington Capitals is the 61% pick to win \u2014 a clear call."
     },
     {
       "game_id": "ed40f38985b21820efafde652ce12530",
@@ -2233,34 +2161,34 @@
       "rationale": "Missouri Tigers is the 60% pick to win \u2014 a clear call. ESPN: Pop-Tarts Bowl."
     },
     {
-      "game_id": "a8e5bf71e712f21d9f3973c9c69023aa",
+      "game_id": "1e8d56ec5f70293f01479836b0851ced",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
-      "commence_time": "2026-12-26T23:00:00Z",
-      "home_team": "Florida Panthers",
-      "away_team": "Tampa Bay Lightning",
+      "commence_time": "2026-12-27T20:10:00Z",
+      "home_team": "Chicago Blackhawks",
+      "away_team": "Philadelphia Flyers",
       "market": "totals",
       "pick": "Over 5.5",
       "selection": "Over",
       "point": 5.5,
-      "prob": 0.5982,
-      "prob_pct": 59.8,
-      "confidence": 0.54,
-      "model_prob_pct": 63.6,
-      "market_prob_pct": 54.5,
-      "fair_price_american": -149,
+      "prob": 0.6006,
+      "prob_pct": 60.1,
+      "confidence": 0.52,
+      "model_prob_pct": 64.2,
+      "market_prob_pct": 54.3,
+      "fair_price_american": -150,
       "outcomes": [
         {
           "label": "Over 5.5",
-          "prob_pct": 59.8
+          "prob_pct": 60.1
         },
         {
           "label": "Under 5.5",
-          "prob_pct": 40.2
+          "prob_pct": 39.9
         }
       ],
       "context": null,
-      "rationale": "Expected ~6.3 combined points; Over 5.5 is the 60% call \u2014 a lean."
+      "rationale": "Expected ~6.3 combined points; Over 5.5 is the 60% call \u2014 a clear call."
     },
     {
       "game_id": "67d842cb73300ef923959105698b63bb",
@@ -2293,66 +2221,98 @@
       "rationale": "Expected ~3.0-point margin; Los Angeles Chargers +8.5 is the 60% side to cover \u2014 a lean."
     },
     {
-      "game_id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
+      "game_id": "300f25965fc41a09de342864c6acebca",
       "sport_key": "americanfootball_ncaaf",
       "sport_title": "NCAAF",
-      "commence_time": "2027-01-15T00:30:00Z",
-      "home_team": "Texas Longhorns",
-      "away_team": "BYU Cougars",
-      "market": "h2h",
-      "pick": "Texas Longhorns ML",
-      "selection": "Texas Longhorns",
-      "point": null,
-      "prob": 0.5971,
-      "prob_pct": 59.7,
-      "confidence": 0.43,
-      "model_prob_pct": 52.5,
-      "market_prob_pct": 69.8,
+      "commence_time": "2026-12-28T22:00:00Z",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Duke Blue Devils",
+      "market": "totals",
+      "pick": "Over 51.5",
+      "selection": "Over",
+      "point": 51.5,
+      "prob": 0.5961,
+      "prob_pct": 59.6,
+      "confidence": 0.42,
+      "model_prob_pct": 66.2,
+      "market_prob_pct": 49.8,
       "fair_price_american": -148,
       "outcomes": [
         {
-          "label": "Texas Longhorns ML",
-          "prob_pct": 59.7
+          "label": "Over 51.5",
+          "prob_pct": 59.6
         },
         {
-          "label": "BYU Cougars ML",
-          "prob_pct": 40.3
+          "label": "Under 51.5",
+          "prob_pct": 40.4
         }
       ],
       "context": {
         "notes": "ESPN: game is Final."
       },
-      "rationale": "Texas Longhorns is the 60% pick to win \u2014 a lean. ESPN: game is Final."
+      "rationale": "Expected ~56.1 combined points; Over 51.5 is the 60% call \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "7188f7b47ab2edcafc4395f30da31e56",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Minnesota Wild",
-      "away_team": "Winnipeg Jets",
+      "game_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "Miami Heat",
+      "away_team": "Charlotte Hornets",
       "market": "spreads",
-      "pick": "Winnipeg Jets +1.5",
-      "selection": "Winnipeg Jets",
-      "point": 1.5,
-      "prob": 0.5912,
+      "pick": "Charlotte Hornets +9.5",
+      "selection": "Charlotte Hornets",
+      "point": 9.5,
+      "prob": 0.5913,
       "prob_pct": 59.1,
-      "confidence": 0.84,
-      "model_prob_pct": 59.8,
-      "market_prob_pct": 58.3,
+      "confidence": 0.42,
+      "model_prob_pct": 65.6,
+      "market_prob_pct": 49.8,
       "fair_price_american": -145,
       "outcomes": [
         {
-          "label": "Winnipeg Jets +1.5",
+          "label": "Charlotte Hornets +9.5",
           "prob_pct": 59.1
         },
         {
-          "label": "Minnesota Wild -1.5",
+          "label": "Miami Heat -9.5",
+          "prob_pct": 40.9
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~4.7-point margin; Charlotte Hornets +9.5 is the 59% side to cover \u2014 a lean. ESPN: game is Final."
+    },
+    {
+      "game_id": "355849e1e3a022cc75735a884a18499e",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-27T22:10:00Z",
+      "home_team": "St Louis Blues",
+      "away_team": "New York Rangers",
+      "market": "h2h",
+      "pick": "St Louis Blues ML",
+      "selection": "St Louis Blues",
+      "point": null,
+      "prob": 0.5912,
+      "prob_pct": 59.1,
+      "confidence": 0.59,
+      "model_prob_pct": 62.9,
+      "market_prob_pct": 54.3,
+      "fair_price_american": -145,
+      "outcomes": [
+        {
+          "label": "St Louis Blues ML",
+          "prob_pct": 59.1
+        },
+        {
+          "label": "New York Rangers ML",
           "prob_pct": 40.9
         }
       ],
       "context": null,
-      "rationale": "Expected ~1.0-point margin; Winnipeg Jets +1.5 is the 59% side to cover \u2014 a lean."
+      "rationale": "St Louis Blues is the 59% pick to win \u2014 a lean."
     },
     {
       "game_id": "366e07cb355b054b5747aa173e789f93",
@@ -2387,34 +2347,96 @@
       "rationale": "Expected ~3.3-point margin; Iowa Hawkeyes +9.5 is the 59% side to cover \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-27T00:10:00Z",
-      "home_team": "Orlando Magic",
-      "away_team": "Toronto Raptors",
-      "market": "totals",
-      "pick": "Over 216",
-      "selection": "Over",
-      "point": 216.0,
-      "prob": 0.5846,
+      "game_id": "2e4a59a16f781cbe48729602229c826b",
+      "sport_key": "americanfootball_ncaaf",
+      "sport_title": "NCAAF",
+      "commence_time": "2026-12-30T20:00:00Z",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Penn State Nittany Lions",
+      "market": "h2h",
+      "pick": "Kentucky Wildcats ML",
+      "selection": "Kentucky Wildcats",
+      "point": null,
+      "prob": 0.5889,
+      "prob_pct": 58.9,
+      "confidence": 0.81,
+      "model_prob_pct": 57.6,
+      "market_prob_pct": 60.5,
+      "fair_price_american": -143,
+      "outcomes": [
+        {
+          "label": "Kentucky Wildcats ML",
+          "prob_pct": 58.9
+        },
+        {
+          "label": "Penn State Nittany Lions ML",
+          "prob_pct": 41.1
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Kentucky Wildcats is the 59% pick to win \u2014 a lean. ESPN: game is Final."
+    },
+    {
+      "game_id": "1e8d56ec5f70293f01479836b0851ced",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-27T20:10:00Z",
+      "home_team": "Chicago Blackhawks",
+      "away_team": "Philadelphia Flyers",
+      "market": "h2h",
+      "pick": "Philadelphia Flyers ML",
+      "selection": "Philadelphia Flyers",
+      "point": null,
+      "prob": 0.5877,
+      "prob_pct": 58.8,
+      "confidence": 0.89,
+      "model_prob_pct": 59.0,
+      "market_prob_pct": 58.5,
+      "fair_price_american": -143,
+      "outcomes": [
+        {
+          "label": "Philadelphia Flyers ML",
+          "prob_pct": 58.8
+        },
+        {
+          "label": "Chicago Blackhawks ML",
+          "prob_pct": 41.2
+        }
+      ],
+      "context": null,
+      "rationale": "Philadelphia Flyers is the 59% pick to win \u2014 a lean."
+    },
+    {
+      "game_id": "903eac20c92f817eacf35a864df3740e",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-28T01:10:00Z",
+      "home_team": "Anaheim Ducks",
+      "away_team": "Colorado Avalanche",
+      "market": "h2h",
+      "pick": "Colorado Avalanche ML",
+      "selection": "Colorado Avalanche",
+      "point": null,
+      "prob": 0.5847,
       "prob_pct": 58.5,
-      "confidence": 0.42,
-      "model_prob_pct": 64.2,
-      "market_prob_pct": 50.0,
+      "confidence": 0.65,
+      "model_prob_pct": 55.3,
+      "market_prob_pct": 62.4,
       "fair_price_american": -141,
       "outcomes": [
         {
-          "label": "Over 216",
+          "label": "Colorado Avalanche ML",
           "prob_pct": 58.5
         },
         {
-          "label": "Under 216",
+          "label": "Anaheim Ducks ML",
           "prob_pct": 41.5
         }
       ],
       "context": null,
-      "rationale": "Expected ~222.0 combined points; Over 216 is the 58% call \u2014 a lean."
+      "rationale": "Colorado Avalanche is the 58% pick to win \u2014 a lean."
     },
     {
       "game_id": "e3fbd4373e1cad4764c4b085cf0edcd4",
@@ -2449,70 +2471,6 @@
       "rationale": "Expected ~58.3 combined points; Over 54.5 is the 58% call \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "e69eb022c3cc916714a48e311539e72e",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T17:00:00Z",
-      "home_team": "Northwestern Wildcats",
-      "away_team": "Virginia Cavaliers",
-      "market": "h2h",
-      "pick": "Northwestern Wildcats ML",
-      "selection": "Northwestern Wildcats",
-      "point": null,
-      "prob": 0.5828,
-      "prob_pct": 58.3,
-      "confidence": 0.87,
-      "model_prob_pct": 58.7,
-      "market_prob_pct": 57.8,
-      "fair_price_american": -140,
-      "outcomes": [
-        {
-          "label": "Northwestern Wildcats ML",
-          "prob_pct": 58.3
-        },
-        {
-          "label": "Virginia Cavaliers ML",
-          "prob_pct": 41.7
-        }
-      ],
-      "context": {
-        "notes": "ESPN: Bad Boy Mowers Pinstripe Bowl."
-      },
-      "rationale": "Northwestern Wildcats is the 58% pick to win \u2014 a lean. ESPN: Bad Boy Mowers Pinstripe Bowl."
-    },
-    {
-      "game_id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2027-01-15T00:30:00Z",
-      "home_team": "Texas Longhorns",
-      "away_team": "BYU Cougars",
-      "market": "spreads",
-      "pick": "BYU Cougars +6.5",
-      "selection": "BYU Cougars",
-      "point": 6.5,
-      "prob": 0.5813,
-      "prob_pct": 58.1,
-      "confidence": 0.41,
-      "model_prob_pct": 63.4,
-      "market_prob_pct": 50.0,
-      "fair_price_american": -139,
-      "outcomes": [
-        {
-          "label": "BYU Cougars +6.5",
-          "prob_pct": 58.1
-        },
-        {
-          "label": "Texas Longhorns -6.5",
-          "prob_pct": 41.9
-        }
-      ],
-      "context": {
-        "notes": "ESPN: game is Final."
-      },
-      "rationale": "Expected ~1.0-point margin; BYU Cougars +6.5 is the 58% side to cover \u2014 a lean. ESPN: game is Final."
-    },
-    {
       "game_id": "366e07cb355b054b5747aa173e789f93",
       "sport_key": "americanfootball_ncaaf",
       "sport_title": "NCAAF",
@@ -2545,128 +2503,98 @@
       "rationale": "Expected ~46.7 combined points; Over 43 is the 58% call \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "2e4a59a16f781cbe48729602229c826b",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-30T20:00:00Z",
-      "home_team": "Kentucky Wildcats",
-      "away_team": "Penn State Nittany Lions",
-      "market": "h2h",
-      "pick": "Kentucky Wildcats ML",
-      "selection": "Kentucky Wildcats",
-      "point": null,
-      "prob": 0.5789,
+      "game_id": "905903cb978f25e3d19378be9f4d166a",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-28T02:10:00Z",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Philadelphia 76ers",
+      "market": "spreads",
+      "pick": "Los Angeles Clippers +8.5",
+      "selection": "Los Angeles Clippers",
+      "point": 8.5,
+      "prob": 0.5787,
       "prob_pct": 57.9,
-      "confidence": 0.79,
-      "model_prob_pct": 56.4,
-      "market_prob_pct": 59.7,
+      "confidence": 0.42,
+      "model_prob_pct": 63.4,
+      "market_prob_pct": 49.8,
       "fair_price_american": -137,
       "outcomes": [
         {
-          "label": "Kentucky Wildcats ML",
+          "label": "Los Angeles Clippers +8.5",
           "prob_pct": 57.9
         },
         {
-          "label": "Penn State Nittany Lions ML",
+          "label": "Philadelphia 76ers -8.5",
           "prob_pct": 42.1
         }
       ],
       "context": {
-        "notes": "ESPN: Bad Boy Mowers Pinstripe Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "Kentucky Wildcats is the 58% pick to win \u2014 a lean. ESPN: Bad Boy Mowers Pinstripe Bowl."
+      "rationale": "Expected ~4.4-point margin; Los Angeles Clippers +8.5 is the 58% side to cover \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "91cd365f6b05c2b79cfade8a41549b89",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-27T00:30:00Z",
-      "home_team": "UCF Knights",
-      "away_team": "Minnesota Golden Gophers",
-      "market": "h2h",
-      "pick": "UCF Knights ML",
-      "selection": "UCF Knights",
-      "point": null,
-      "prob": 0.5759,
-      "prob_pct": 57.6,
-      "confidence": 0.62,
-      "model_prob_pct": 53.9,
-      "market_prob_pct": 62.0,
-      "fair_price_american": -136,
+      "game_id": "183d00f3b95fd677662f3e82848834a2",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "home_team": "New Jersey Devils",
+      "away_team": "Boston Bruins",
+      "market": "spreads",
+      "pick": "Boston Bruins +1.5",
+      "selection": "Boston Bruins",
+      "point": 1.5,
+      "prob": 0.5784,
+      "prob_pct": 57.8,
+      "confidence": 0.84,
+      "model_prob_pct": 58.4,
+      "market_prob_pct": 57.2,
+      "fair_price_american": -137,
       "outcomes": [
         {
-          "label": "UCF Knights ML",
-          "prob_pct": 57.6
+          "label": "Boston Bruins +1.5",
+          "prob_pct": 57.8
         },
         {
-          "label": "Minnesota Golden Gophers ML",
-          "prob_pct": 42.4
+          "label": "New Jersey Devils -1.5",
+          "prob_pct": 42.2
         }
       ],
       "context": {
-        "notes": "ESPN: Cactus Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "UCF Knights is the 58% pick to win \u2014 a lean. ESPN: Cactus Bowl."
+      "rationale": "Expected ~1.0-point margin; Boston Bruins +1.5 is the 58% side to cover \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "70b95f3850ff4ba8618fb4864097e523",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Buffalo Sabres",
-      "away_team": "New Jersey Devils",
-      "market": "h2h",
-      "pick": "New Jersey Devils ML",
-      "selection": "New Jersey Devils",
-      "point": null,
-      "prob": 0.5748,
-      "prob_pct": 57.5,
-      "confidence": 0.86,
-      "model_prob_pct": 58.1,
-      "market_prob_pct": 56.7,
-      "fair_price_american": -135,
-      "outcomes": [
-        {
-          "label": "New Jersey Devils ML",
-          "prob_pct": 57.5
-        },
-        {
-          "label": "Buffalo Sabres ML",
-          "prob_pct": 42.5
-        }
-      ],
-      "context": null,
-      "rationale": "New Jersey Devils is the 57% pick to win \u2014 a lean."
-    },
-    {
-      "game_id": "62a4b244f1e462dd282a30f5a2bf255d",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Nashville Predators",
-      "away_team": "Detroit Red Wings",
+      "game_id": "67d842cb73300ef923959105698b63bb",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2027-01-03T01:00:00Z",
+      "home_team": "Los Angeles Chargers",
+      "away_team": "Kansas City Chiefs",
       "market": "totals",
-      "pick": "Over 5.5",
-      "selection": "Over",
-      "point": 5.5,
-      "prob": 0.568,
-      "prob_pct": 56.8,
-      "confidence": 0.73,
-      "model_prob_pct": 58.3,
-      "market_prob_pct": 54.7,
-      "fair_price_american": -131,
+      "pick": "Under 46",
+      "selection": "Under",
+      "point": 46.0,
+      "prob": 0.5755,
+      "prob_pct": 57.6,
+      "confidence": 0.42,
+      "model_prob_pct": 62.7,
+      "market_prob_pct": 50.0,
+      "fair_price_american": -136,
       "outcomes": [
         {
-          "label": "Over 5.5",
-          "prob_pct": 56.8
+          "label": "Under 46",
+          "prob_pct": 57.6
         },
         {
-          "label": "Under 5.5",
-          "prob_pct": 43.2
+          "label": "Over 46",
+          "prob_pct": 42.4
         }
       ],
       "context": null,
-      "rationale": "Expected ~6.0 combined points; Over 5.5 is the 57% call \u2014 a lean."
+      "rationale": "Expected ~42.8 combined points; Under 46 is the 58% call \u2014 a lean."
     },
     {
       "game_id": "8fd00347b6d77ce384d83cba814430d7",
@@ -2676,27 +2604,121 @@
       "home_team": "New Orleans Saints",
       "away_team": "Arizona Cardinals",
       "market": "spreads",
-      "pick": "Arizona Cardinals +6.5",
+      "pick": "Arizona Cardinals +7",
       "selection": "Arizona Cardinals",
-      "point": 6.5,
-      "prob": 0.5661,
-      "prob_pct": 56.6,
-      "confidence": 0.49,
-      "model_prob_pct": 61.1,
-      "market_prob_pct": 50.4,
-      "fair_price_american": -130,
+      "point": 7.0,
+      "prob": 0.5725,
+      "prob_pct": 57.2,
+      "confidence": 0.43,
+      "model_prob_pct": 62.5,
+      "market_prob_pct": 49.7,
+      "fair_price_american": -134,
       "outcomes": [
         {
-          "label": "Arizona Cardinals +6.5",
-          "prob_pct": 56.6
+          "label": "Arizona Cardinals +7",
+          "prob_pct": 57.2
         },
         {
-          "label": "New Orleans Saints -6.5",
-          "prob_pct": 43.4
+          "label": "New Orleans Saints -7",
+          "prob_pct": 42.8
         }
       ],
       "context": null,
-      "rationale": "Expected ~2.7-point margin; Arizona Cardinals +6.5 is the 57% side to cover \u2014 a lean."
+      "rationale": "Expected ~2.7-point margin; Arizona Cardinals +7 is the 57% side to cover \u2014 a lean."
+    },
+    {
+      "game_id": "355849e1e3a022cc75735a884a18499e",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-27T22:10:00Z",
+      "home_team": "St Louis Blues",
+      "away_team": "New York Rangers",
+      "market": "totals",
+      "pick": "Under 6.5",
+      "selection": "Under",
+      "point": 6.5,
+      "prob": 0.5682,
+      "prob_pct": 56.8,
+      "confidence": 0.66,
+      "model_prob_pct": 59.3,
+      "market_prob_pct": 53.4,
+      "fair_price_american": -132,
+      "outcomes": [
+        {
+          "label": "Under 6.5",
+          "prob_pct": 56.8
+        },
+        {
+          "label": "Over 6.5",
+          "prob_pct": 43.2
+        }
+      ],
+      "context": null,
+      "rationale": "Expected ~6.0 combined points; Under 6.5 is the 57% call \u2014 a lean."
+    },
+    {
+      "game_id": "169054107e05e46cd457492d878e90fe",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-28T01:10:00Z",
+      "home_team": "Denver Nuggets",
+      "away_team": "Indiana Pacers",
+      "market": "totals",
+      "pick": "Under 232.5",
+      "selection": "Under",
+      "point": 232.5,
+      "prob": 0.568,
+      "prob_pct": 56.8,
+      "confidence": 0.47,
+      "model_prob_pct": 61.3,
+      "market_prob_pct": 50.2,
+      "fair_price_american": -131,
+      "outcomes": [
+        {
+          "label": "Under 232.5",
+          "prob_pct": 56.8
+        },
+        {
+          "label": "Over 232.5",
+          "prob_pct": 43.2
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~227.8 combined points; Under 232.5 is the 57% call \u2014 a lean. ESPN: game is Final."
+    },
+    {
+      "game_id": "c96a3e9e40569b4ed5a546dff131c61d",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2027-01-02T21:30:00Z",
+      "home_team": "Jacksonville Jaguars",
+      "away_team": "Washington Commanders",
+      "market": "totals",
+      "pick": "Under 46.5",
+      "selection": "Under",
+      "point": 46.5,
+      "prob": 0.565,
+      "prob_pct": 56.5,
+      "confidence": 0.48,
+      "model_prob_pct": 60.7,
+      "market_prob_pct": 50.1,
+      "fair_price_american": -130,
+      "outcomes": [
+        {
+          "label": "Under 46.5",
+          "prob_pct": 56.5
+        },
+        {
+          "label": "Over 46.5",
+          "prob_pct": 43.5
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~43.9 combined points; Under 46.5 is the 56% call \u2014 a lean. ESPN: game is Final."
     },
     {
       "game_id": "bf2ce709283431569460ec0071bc947b",
@@ -2709,11 +2731,11 @@
       "pick": "Louisville Cardinals +7",
       "selection": "Louisville Cardinals",
       "point": 7.0,
-      "prob": 0.5655,
+      "prob": 0.5647,
       "prob_pct": 56.5,
-      "confidence": 0.44,
+      "confidence": 0.43,
       "model_prob_pct": 61.5,
-      "market_prob_pct": 49.4,
+      "market_prob_pct": 49.2,
       "fair_price_american": -130,
       "outcomes": [
         {
@@ -2728,37 +2750,7 @@
       "context": {
         "notes": "ESPN: Pop-Tarts Bowl."
       },
-      "rationale": "Expected ~2.8-point margin; Louisville Cardinals +7 is the 57% side to cover \u2014 a lean. ESPN: Pop-Tarts Bowl."
-    },
-    {
-      "game_id": "67d842cb73300ef923959105698b63bb",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-03T01:00:00Z",
-      "home_team": "Los Angeles Chargers",
-      "away_team": "Kansas City Chiefs",
-      "market": "totals",
-      "pick": "Under 45.5",
-      "selection": "Under",
-      "point": 45.5,
-      "prob": 0.5635,
-      "prob_pct": 56.4,
-      "confidence": 0.48,
-      "model_prob_pct": 60.8,
-      "market_prob_pct": 49.9,
-      "fair_price_american": -129,
-      "outcomes": [
-        {
-          "label": "Under 45.5",
-          "prob_pct": 56.4
-        },
-        {
-          "label": "Over 45.5",
-          "prob_pct": 43.6
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~42.8 combined points; Under 45.5 is the 56% call \u2014 a lean."
+      "rationale": "Expected ~2.8-point margin; Louisville Cardinals +7 is the 56% side to cover \u2014 a lean. ESPN: Pop-Tarts Bowl."
     },
     {
       "game_id": "f62dba1e231083f489c391271a1f171c",
@@ -2771,11 +2763,11 @@
       "pick": "New England Patriots +3",
       "selection": "New England Patriots",
       "point": 3.0,
-      "prob": 0.5626,
+      "prob": 0.5627,
       "prob_pct": 56.3,
-      "confidence": 0.44,
+      "confidence": 0.43,
       "model_prob_pct": 61.1,
-      "market_prob_pct": 49.1,
+      "market_prob_pct": 49.0,
       "fair_price_american": -129,
       "outcomes": [
         {
@@ -2793,34 +2785,162 @@
       "rationale": "Expected ~0.8-point margin; New England Patriots +3 is the 56% side to cover \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "9128196a21d38371bc9caae9e2b5c446",
+      "game_id": "903eac20c92f817eacf35a864df3740e",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Montr\u00e9al Canadiens",
-      "away_team": "Toronto Maple Leafs",
+      "commence_time": "2026-12-28T01:10:00Z",
+      "home_team": "Anaheim Ducks",
+      "away_team": "Colorado Avalanche",
       "market": "totals",
-      "pick": "Under 6.5",
-      "selection": "Under",
+      "pick": "Over 6.5",
+      "selection": "Over",
       "point": 6.5,
-      "prob": 0.5579,
-      "prob_pct": 55.8,
-      "confidence": 0.77,
-      "model_prob_pct": 56.9,
-      "market_prob_pct": 54.2,
-      "fair_price_american": -126,
+      "prob": 0.5612,
+      "prob_pct": 56.1,
+      "confidence": 0.8,
+      "model_prob_pct": 57.0,
+      "market_prob_pct": 54.9,
+      "fair_price_american": -128,
       "outcomes": [
         {
-          "label": "Under 6.5",
-          "prob_pct": 55.8
+          "label": "Over 6.5",
+          "prob_pct": 56.1
         },
         {
-          "label": "Over 6.5",
-          "prob_pct": 44.2
+          "label": "Under 6.5",
+          "prob_pct": 43.9
         }
       ],
       "context": null,
-      "rationale": "Expected ~6.1 combined points; Under 6.5 is the 56% call \u2014 a lean."
+      "rationale": "Expected ~6.9 combined points; Over 6.5 is the 56% call \u2014 a lean."
+    },
+    {
+      "game_id": "183d00f3b95fd677662f3e82848834a2",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "home_team": "New Jersey Devils",
+      "away_team": "Boston Bruins",
+      "market": "totals",
+      "pick": "Over 6.5",
+      "selection": "Over",
+      "point": 6.5,
+      "prob": 0.5533,
+      "prob_pct": 55.3,
+      "confidence": 0.79,
+      "model_prob_pct": 56.4,
+      "market_prob_pct": 53.9,
+      "fair_price_american": -124,
+      "outcomes": [
+        {
+          "label": "Over 6.5",
+          "prob_pct": 55.3
+        },
+        {
+          "label": "Under 6.5",
+          "prob_pct": 44.7
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~6.9 combined points; Over 6.5 is the 55% call \u2014 a lean. ESPN: game is Final."
+    },
+    {
+      "game_id": "f2e03f9b857485bb13211ee0f5eb5935",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2027-01-03T18:00:00Z",
+      "home_team": "Cleveland Browns",
+      "away_team": "Indianapolis Colts",
+      "market": "totals",
+      "pick": "Over 40.5",
+      "selection": "Over",
+      "point": 40.5,
+      "prob": 0.5529,
+      "prob_pct": 55.3,
+      "confidence": 0.49,
+      "model_prob_pct": 59.3,
+      "market_prob_pct": 49.2,
+      "fair_price_american": -124,
+      "outcomes": [
+        {
+          "label": "Over 40.5",
+          "prob_pct": 55.3
+        },
+        {
+          "label": "Under 40.5",
+          "prob_pct": 44.7
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~42.8 combined points; Over 40.5 is the 55% call \u2014 a lean. ESPN: game is Final."
+    },
+    {
+      "game_id": "c96a3e9e40569b4ed5a546dff131c61d",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2027-01-02T21:30:00Z",
+      "home_team": "Jacksonville Jaguars",
+      "away_team": "Washington Commanders",
+      "market": "spreads",
+      "pick": "Washington Commanders +7.5",
+      "selection": "Washington Commanders",
+      "point": 7.5,
+      "prob": 0.5521,
+      "prob_pct": 55.2,
+      "confidence": 0.57,
+      "model_prob_pct": 58.3,
+      "market_prob_pct": 50.5,
+      "fair_price_american": -123,
+      "outcomes": [
+        {
+          "label": "Washington Commanders +7.5",
+          "prob_pct": 55.2
+        },
+        {
+          "label": "Jacksonville Jaguars -7.5",
+          "prob_pct": 44.8
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~4.7-point margin; Washington Commanders +7.5 is the 55% side to cover \u2014 a lean. ESPN: game is Final."
+    },
+    {
+      "game_id": "f6dae664b09deb354075b57032fdf18c",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "home_team": "San Antonio Spurs",
+      "away_team": "Atlanta Hawks",
+      "market": "spreads",
+      "pick": "Atlanta Hawks +5.5",
+      "selection": "Atlanta Hawks",
+      "point": 5.5,
+      "prob": 0.5518,
+      "prob_pct": 55.2,
+      "confidence": 0.51,
+      "model_prob_pct": 59.3,
+      "market_prob_pct": 49.3,
+      "fair_price_american": -123,
+      "outcomes": [
+        {
+          "label": "Atlanta Hawks +5.5",
+          "prob_pct": 55.2
+        },
+        {
+          "label": "San Antonio Spurs -6.5",
+          "prob_pct": 44.8
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~3.7-point margin; Atlanta Hawks +5.5 is the 55% side to cover \u2014 a lean. ESPN: game is Final."
     },
     {
       "game_id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d",
@@ -2833,11 +2953,11 @@
       "pick": "Clemson Tigers ML",
       "selection": "Clemson Tigers",
       "point": null,
-      "prob": 0.5515,
+      "prob": 0.5508,
       "prob_pct": 55.1,
       "confidence": 0.86,
       "model_prob_pct": 54.8,
-      "market_prob_pct": 55.6,
+      "market_prob_pct": 55.4,
       "fair_price_american": -123,
       "outcomes": [
         {
@@ -2887,94 +3007,68 @@
       "rationale": "Expected ~47.5 combined points; Over 45.5 is the 55% call \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "a8e5bf71e712f21d9f3973c9c69023aa",
+      "game_id": "fd30e84081191d7299710432b3f7ca7b",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
-      "commence_time": "2026-12-26T23:00:00Z",
-      "home_team": "Florida Panthers",
-      "away_team": "Tampa Bay Lightning",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "home_team": "New York Islanders",
+      "away_team": "Ottawa Senators",
       "market": "h2h",
-      "pick": "Florida Panthers ML",
-      "selection": "Florida Panthers",
+      "pick": "Ottawa Senators ML",
+      "selection": "Ottawa Senators",
       "point": null,
-      "prob": 0.5468,
+      "prob": 0.5474,
       "prob_pct": 54.7,
-      "confidence": 0.79,
-      "model_prob_pct": 55.9,
-      "market_prob_pct": 53.1,
+      "confidence": 0.46,
+      "model_prob_pct": 46.7,
+      "market_prob_pct": 64.4,
       "fair_price_american": -121,
       "outcomes": [
         {
-          "label": "Florida Panthers ML",
+          "label": "Ottawa Senators ML",
           "prob_pct": 54.7
         },
         {
-          "label": "Tampa Bay Lightning ML",
+          "label": "New York Islanders ML",
           "prob_pct": 45.3
         }
       ],
-      "context": null,
-      "rationale": "Florida Panthers is the 55% pick to win \u2014 a lean."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Ottawa Senators is the 55% pick to win \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "7188f7b47ab2edcafc4395f30da31e56",
+      "game_id": "fd30e84081191d7299710432b3f7ca7b",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Minnesota Wild",
-      "away_team": "Winnipeg Jets",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "home_team": "New York Islanders",
+      "away_team": "Ottawa Senators",
       "market": "totals",
-      "pick": "Under 6.5",
-      "selection": "Under",
-      "point": 6.5,
-      "prob": 0.5467,
+      "pick": "Over 5.5",
+      "selection": "Over",
+      "point": 5.5,
+      "prob": 0.5468,
       "prob_pct": 54.7,
       "confidence": 0.82,
-      "model_prob_pct": 55.3,
+      "model_prob_pct": 55.4,
       "market_prob_pct": 53.8,
       "fair_price_american": -121,
       "outcomes": [
         {
-          "label": "Under 6.5",
+          "label": "Over 5.5",
           "prob_pct": 54.7
         },
         {
-          "label": "Over 6.5",
+          "label": "Under 5.5",
           "prob_pct": 45.3
         }
       ],
-      "context": null,
-      "rationale": "Expected ~6.2 combined points; Under 6.5 is the 55% call \u2014 a lean."
-    },
-    {
-      "game_id": "93c0f4b947b1a354841affcf8e99b8ae",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Boston Bruins",
-      "away_team": "New York Islanders",
-      "market": "totals",
-      "pick": "Under 6.5",
-      "selection": "Under",
-      "point": 6.5,
-      "prob": 0.5462,
-      "prob_pct": 54.6,
-      "confidence": 0.82,
-      "model_prob_pct": 55.3,
-      "market_prob_pct": 53.7,
-      "fair_price_american": -120,
-      "outcomes": [
-        {
-          "label": "Under 6.5",
-          "prob_pct": 54.6
-        },
-        {
-          "label": "Over 6.5",
-          "prob_pct": 45.4
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~6.2 combined points; Under 6.5 is the 55% call \u2014 a lean."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~5.8 combined points; Over 5.5 is the 55% call \u2014 a lean. ESPN: game is Final."
     },
     {
       "game_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
@@ -3009,126 +3103,6 @@
       "rationale": "Expected ~4.0-point margin; Iowa State Cyclones +7.5 is the 54% side to cover \u2014 a lean. ESPN: Pop-Tarts Bowl."
     },
     {
-      "game_id": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T01:00:00Z",
-      "home_team": "Washington Capitals",
-      "away_team": "Columbus Blue Jackets",
-      "market": "totals",
-      "pick": "Under 6.5",
-      "selection": "Under",
-      "point": 6.5,
-      "prob": 0.5436,
-      "prob_pct": 54.4,
-      "confidence": 0.84,
-      "model_prob_pct": 54.8,
-      "market_prob_pct": 53.7,
-      "fair_price_american": -119,
-      "outcomes": [
-        {
-          "label": "Under 6.5",
-          "prob_pct": 54.4
-        },
-        {
-          "label": "Over 6.5",
-          "prob_pct": 45.6
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~6.2 combined points; Under 6.5 is the 54% call \u2014 a lean."
-    },
-    {
-      "game_id": "c96a3e9e40569b4ed5a546dff131c61d",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-02T21:30:00Z",
-      "home_team": "Jacksonville Jaguars",
-      "away_team": "Washington Commanders",
-      "market": "spreads",
-      "pick": "Washington Commanders +8",
-      "selection": "Washington Commanders",
-      "point": 8.0,
-      "prob": 0.5411,
-      "prob_pct": 54.1,
-      "confidence": 0.55,
-      "model_prob_pct": 58.0,
-      "market_prob_pct": 48.8,
-      "fair_price_american": -118,
-      "outcomes": [
-        {
-          "label": "Washington Commanders +8",
-          "prob_pct": 54.1
-        },
-        {
-          "label": "Jacksonville Jaguars -8",
-          "prob_pct": 45.9
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~5.3-point margin; Washington Commanders +8 is the 54% side to cover \u2014 a lean."
-    },
-    {
-      "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-01T01:15:00Z",
-      "home_team": "Cincinnati Bengals",
-      "away_team": "Baltimore Ravens",
-      "market": "totals",
-      "pick": "Under 50.5",
-      "selection": "Under",
-      "point": 50.5,
-      "prob": 0.538,
-      "prob_pct": 53.8,
-      "confidence": 0.62,
-      "model_prob_pct": 56.5,
-      "market_prob_pct": 49.8,
-      "fair_price_american": -116,
-      "outcomes": [
-        {
-          "label": "Under 50.5",
-          "prob_pct": 53.8
-        },
-        {
-          "label": "Over 50.5",
-          "prob_pct": 46.2
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~48.9 combined points; Under 50.5 is the 54% call \u2014 a lean."
-    },
-    {
-      "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2026-12-27T01:00:00Z",
-      "home_team": "Minnesota Vikings",
-      "away_team": "Washington Commanders",
-      "market": "totals",
-      "pick": "Under 42.5",
-      "selection": "Under",
-      "point": 42.5,
-      "prob": 0.5379,
-      "prob_pct": 53.8,
-      "confidence": 0.58,
-      "model_prob_pct": 56.9,
-      "market_prob_pct": 49.1,
-      "fair_price_american": -116,
-      "outcomes": [
-        {
-          "label": "Under 42.5",
-          "prob_pct": 53.8
-        },
-        {
-          "label": "Over 42.5",
-          "prob_pct": 46.2
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~40.8 combined points; Under 42.5 is the 54% call \u2014 a lean."
-    },
-    {
       "game_id": "a9323f3671761db3d8268f78f341cfd1",
       "sport_key": "americanfootball_ncaaf",
       "sport_title": "NCAAF",
@@ -3161,94 +3135,256 @@
       "rationale": "Notre Dame Fighting Irish is the 54% pick to win \u2014 a lean. ESPN: College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl."
     },
     {
-      "game_id": "c96a3e9e40569b4ed5a546dff131c61d",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-02T21:30:00Z",
-      "home_team": "Jacksonville Jaguars",
-      "away_team": "Washington Commanders",
-      "market": "totals",
-      "pick": "Under 46",
-      "selection": "Under",
-      "point": 46.0,
-      "prob": 0.5368,
+      "game_id": "4ccfae94cd012a831b8e7b9fbcbe8b02",
+      "sport_key": "americanfootball_ncaaf",
+      "sport_title": "NCAAF",
+      "commence_time": "2026-12-31T19:00:00Z",
+      "home_team": "UCLA Bruins",
+      "away_team": "SMU Mustangs",
+      "market": "spreads",
+      "pick": "SMU Mustangs +4.5",
+      "selection": "SMU Mustangs",
+      "point": 4.5,
+      "prob": 0.5373,
       "prob_pct": 53.7,
-      "confidence": 0.64,
-      "model_prob_pct": 56.2,
-      "market_prob_pct": 50.0,
+      "confidence": 0.54,
+      "model_prob_pct": 57.5,
+      "market_prob_pct": 48.4,
       "fair_price_american": -116,
       "outcomes": [
         {
-          "label": "Under 46",
+          "label": "SMU Mustangs +4.5",
           "prob_pct": 53.7
         },
         {
-          "label": "Over 46",
+          "label": "UCLA Bruins -7",
           "prob_pct": 46.3
         }
       ],
-      "context": null,
-      "rationale": "Expected ~44.5 combined points; Under 46 is the 54% call \u2014 a lean."
+      "context": {
+        "notes": "ESPN: Old El Paso Sun Bowl."
+      },
+      "rationale": "Expected ~4.0-point margin; SMU Mustangs +4.5 is the 54% side to cover \u2014 a lean. ESPN: Old El Paso Sun Bowl."
     },
     {
-      "game_id": "f2e03f9b857485bb13211ee0f5eb5935",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-03T18:00:00Z",
-      "home_team": "Cleveland Browns",
-      "away_team": "Indianapolis Colts",
+      "game_id": "d326057374497f1602ae8d72ef618254",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:00:00Z",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Gardner-Webb Bulldogs",
       "market": "totals",
-      "pick": "Over 40.5",
+      "pick": "Over 148.5",
       "selection": "Over",
-      "point": 40.5,
-      "prob": 0.5366,
-      "prob_pct": 53.7,
-      "confidence": 0.58,
-      "model_prob_pct": 56.8,
-      "market_prob_pct": 49.1,
+      "point": 148.5,
+      "prob": 0.5364,
+      "prob_pct": 53.6,
+      "confidence": 0.64,
+      "model_prob_pct": 55.9,
+      "market_prob_pct": 50.2,
       "fair_price_american": -116,
       "outcomes": [
         {
-          "label": "Over 40.5",
-          "prob_pct": 53.7
+          "label": "Over 148.5",
+          "prob_pct": 53.6
         },
         {
-          "label": "Under 40.5",
-          "prob_pct": 46.3
+          "label": "Under 148.5",
+          "prob_pct": 46.4
         }
       ],
       "context": null,
-      "rationale": "Expected ~42.2 combined points; Over 40.5 is the 54% call \u2014 a lean."
+      "rationale": "Expected ~150.4 combined points; Over 148.5 is the 54% call \u2014 a lean."
     },
     {
-      "game_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+      "game_id": "5842eba937740ae02ed257b67881dc26",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T01:00:00Z",
+      "home_team": "LSU Tigers",
+      "away_team": "Washington St Cougars",
+      "market": "totals",
+      "pick": "Over 152.5",
+      "selection": "Over",
+      "point": 152.5,
+      "prob": 0.5361,
+      "prob_pct": 53.6,
+      "confidence": 0.68,
+      "model_prob_pct": 55.4,
+      "market_prob_pct": 50.9,
+      "fair_price_american": -116,
+      "outcomes": [
+        {
+          "label": "Over 152.5",
+          "prob_pct": 53.6
+        },
+        {
+          "label": "Under 152.5",
+          "prob_pct": 46.4
+        }
+      ],
+      "context": null,
+      "rationale": "Expected ~154.2 combined points; Over 152.5 is the 54% call \u2014 a lean."
+    },
+    {
+      "game_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-27T03:40:00Z",
-      "home_team": "Los Angeles Clippers",
-      "away_team": "Memphis Grizzlies",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "Miami Heat",
+      "away_team": "Charlotte Hornets",
+      "market": "totals",
+      "pick": "Over 219.5",
+      "selection": "Over",
+      "point": 219.5,
+      "prob": 0.5331,
+      "prob_pct": 53.3,
+      "confidence": 0.64,
+      "model_prob_pct": 55.5,
+      "market_prob_pct": 49.9,
+      "fair_price_american": -114,
+      "outcomes": [
+        {
+          "label": "Over 219.5",
+          "prob_pct": 53.3
+        },
+        {
+          "label": "Under 219.5",
+          "prob_pct": 46.7
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~221.8 combined points; Over 219.5 is the 53% call \u2014 a lean. ESPN: game is Final."
+    },
+    {
+      "game_id": "0bc6f06ce733090aebc162502efa0d7d",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "New York Knicks",
+      "away_team": "Brooklyn Nets",
+      "market": "totals",
+      "pick": "Over 213",
+      "selection": "Over",
+      "point": 213.0,
+      "prob": 0.5308,
+      "prob_pct": 53.1,
+      "confidence": 0.66,
+      "model_prob_pct": 55.2,
+      "market_prob_pct": 50.0,
+      "fair_price_american": -113,
+      "outcomes": [
+        {
+          "label": "Over 213",
+          "prob_pct": 53.1
+        },
+        {
+          "label": "Under 213",
+          "prob_pct": 46.9
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~215.1 combined points; Over 213 is the 53% call \u2014 a lean. ESPN: game is Final."
+    },
+    {
+      "game_id": "4ccfae94cd012a831b8e7b9fbcbe8b02",
+      "sport_key": "americanfootball_ncaaf",
+      "sport_title": "NCAAF",
+      "commence_time": "2026-12-31T19:00:00Z",
+      "home_team": "UCLA Bruins",
+      "away_team": "SMU Mustangs",
+      "market": "totals",
+      "pick": "Under 48.5",
+      "selection": "Under",
+      "point": 48.5,
+      "prob": 0.5297,
+      "prob_pct": 53.0,
+      "confidence": 0.6,
+      "model_prob_pct": 55.8,
+      "market_prob_pct": 48.8,
+      "fair_price_american": -113,
+      "outcomes": [
+        {
+          "label": "Under 48.5",
+          "prob_pct": 53.0
+        },
+        {
+          "label": "Over 48.5",
+          "prob_pct": 47.0
+        }
+      ],
+      "context": {
+        "notes": "ESPN: Old El Paso Sun Bowl."
+      },
+      "rationale": "Expected ~46.9 combined points; Under 48.5 is the 53% call \u2014 a lean. ESPN: Old El Paso Sun Bowl."
+    },
+    {
+      "game_id": "f6dae664b09deb354075b57032fdf18c",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "home_team": "San Antonio Spurs",
+      "away_team": "Atlanta Hawks",
+      "market": "totals",
+      "pick": "Under 220",
+      "selection": "Under",
+      "point": 220.0,
+      "prob": 0.5296,
+      "prob_pct": 53.0,
+      "confidence": 0.67,
+      "model_prob_pct": 55.0,
+      "market_prob_pct": 50.0,
+      "fair_price_american": -113,
+      "outcomes": [
+        {
+          "label": "Under 220",
+          "prob_pct": 53.0
+        },
+        {
+          "label": "Over 220",
+          "prob_pct": 47.0
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~217.9 combined points; Under 220 is the 53% call \u2014 a lean. ESPN: game is Final."
+    },
+    {
+      "game_id": "5629844b64f516e3ac845e724ab277ff",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "Orlando Magic",
+      "away_team": "Milwaukee Bucks",
       "market": "totals",
       "pick": "Over 220",
       "selection": "Over",
       "point": 220.0,
-      "prob": 0.5335,
-      "prob_pct": 53.4,
-      "confidence": 0.65,
-      "model_prob_pct": 55.6,
+      "prob": 0.5292,
+      "prob_pct": 52.9,
+      "confidence": 0.68,
+      "model_prob_pct": 54.9,
       "market_prob_pct": 50.0,
-      "fair_price_american": -114,
+      "fair_price_american": -112,
       "outcomes": [
         {
           "label": "Over 220",
-          "prob_pct": 53.4
+          "prob_pct": 52.9
         },
         {
           "label": "Under 220",
-          "prob_pct": 46.6
+          "prob_pct": 47.1
         }
       ],
-      "context": null,
-      "rationale": "Expected ~222.3 combined points; Over 220 is the 53% call \u2014 a lean."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~222.0 combined points; Over 220 is the 53% call \u2014 a lean. ESPN: game is Final."
     },
     {
       "game_id": "f62dba1e231083f489c391271a1f171c",
@@ -3261,56 +3397,26 @@
       "pick": "Denver Broncos ML",
       "selection": "Denver Broncos",
       "point": null,
-      "prob": 0.5301,
-      "prob_pct": 53.0,
-      "confidence": 0.43,
+      "prob": 0.5292,
+      "prob_pct": 52.9,
+      "confidence": 0.42,
       "model_prob_pct": 47.7,
-      "market_prob_pct": 60.6,
-      "fair_price_american": -113,
+      "market_prob_pct": 60.8,
+      "fair_price_american": -112,
       "outcomes": [
         {
           "label": "Denver Broncos ML",
-          "prob_pct": 53.0
+          "prob_pct": 52.9
         },
         {
           "label": "New England Patriots ML",
-          "prob_pct": 47.0
+          "prob_pct": 47.1
         }
       ],
       "context": {
         "notes": "ESPN: game is Final."
       },
       "rationale": "Denver Broncos is the 53% pick to win \u2014 a lean. ESPN: game is Final."
-    },
-    {
-      "game_id": "5f1cdbe314b89155d9de7d41a4d30e41",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T03:00:00Z",
-      "home_team": "San Jose Sharks",
-      "away_team": "Vegas Golden Knights",
-      "market": "h2h",
-      "pick": "San Jose Sharks ML",
-      "selection": "San Jose Sharks",
-      "point": null,
-      "prob": 0.5292,
-      "prob_pct": 52.9,
-      "confidence": 0.45,
-      "model_prob_pct": 63.3,
-      "market_prob_pct": 40.0,
-      "fair_price_american": -112,
-      "outcomes": [
-        {
-          "label": "San Jose Sharks ML",
-          "prob_pct": 52.9
-        },
-        {
-          "label": "Vegas Golden Knights ML",
-          "prob_pct": 47.1
-        }
-      ],
-      "context": null,
-      "rationale": "San Jose Sharks is the 53% pick to win \u2014 a lean."
     },
     {
       "game_id": "ed40f38985b21820efafde652ce12530",
@@ -3345,66 +3451,68 @@
       "rationale": "Expected ~4.7-point margin; Missouri Tigers -3 is the 53% side to cover \u2014 a lean. ESPN: Pop-Tarts Bowl."
     },
     {
-      "game_id": "91cd365f6b05c2b79cfade8a41549b89",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-27T00:30:00Z",
-      "home_team": "UCF Knights",
-      "away_team": "Minnesota Golden Gophers",
+      "game_id": "5629844b64f516e3ac845e724ab277ff",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "Orlando Magic",
+      "away_team": "Milwaukee Bucks",
       "market": "spreads",
-      "pick": "Minnesota Golden Gophers +3.5",
-      "selection": "Minnesota Golden Gophers",
-      "point": 3.5,
-      "prob": 0.5271,
+      "pick": "Milwaukee Bucks +8",
+      "selection": "Milwaukee Bucks",
+      "point": 8.0,
+      "prob": 0.5287,
+      "prob_pct": 52.9,
+      "confidence": 0.72,
+      "model_prob_pct": 54.5,
+      "market_prob_pct": 50.6,
+      "fair_price_american": -112,
+      "outcomes": [
+        {
+          "label": "Milwaukee Bucks +8",
+          "prob_pct": 52.9
+        },
+        {
+          "label": "Orlando Magic -8",
+          "prob_pct": 47.1
+        }
+      ],
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~6.7-point margin; Milwaukee Bucks +8 is the 53% side to cover \u2014 a lean. ESPN: game is Final."
+    },
+    {
+      "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2027-01-01T01:15:00Z",
+      "home_team": "Cincinnati Bengals",
+      "away_team": "Baltimore Ravens",
+      "market": "totals",
+      "pick": "Under 50.5",
+      "selection": "Under",
+      "point": 50.5,
+      "prob": 0.5266,
       "prob_pct": 52.7,
-      "confidence": 0.68,
-      "model_prob_pct": 54.8,
+      "confidence": 0.66,
+      "model_prob_pct": 54.6,
       "market_prob_pct": 49.7,
       "fair_price_american": -111,
       "outcomes": [
         {
-          "label": "Minnesota Golden Gophers +3.5",
+          "label": "Under 50.5",
           "prob_pct": 52.7
         },
         {
-          "label": "UCF Knights -3.5",
+          "label": "Over 50.5",
           "prob_pct": 47.3
         }
       ],
       "context": {
-        "notes": "ESPN: Cactus Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "Expected ~1.6-point margin; Minnesota Golden Gophers +3.5 is the 53% side to cover \u2014 a lean. ESPN: Cactus Bowl."
-    },
-    {
-      "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2026-12-27T01:00:00Z",
-      "home_team": "Minnesota Vikings",
-      "away_team": "Washington Commanders",
-      "market": "spreads",
-      "pick": "Washington Commanders +7",
-      "selection": "Washington Commanders",
-      "point": 7.0,
-      "prob": 0.527,
-      "prob_pct": 52.7,
-      "confidence": 0.68,
-      "model_prob_pct": 55.0,
-      "market_prob_pct": 49.5,
-      "fair_price_american": -111,
-      "outcomes": [
-        {
-          "label": "Washington Commanders +7",
-          "prob_pct": 52.7
-        },
-        {
-          "label": "Minnesota Vikings -7",
-          "prob_pct": 47.3
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~5.3-point margin; Washington Commanders +7 is the 53% side to cover \u2014 a lean."
+      "rationale": "Expected ~49.4 combined points; Under 50.5 is the 53% call \u2014 a lean. ESPN: game is Final."
     },
     {
       "game_id": "500a7e732e1d2743b1e412c987f7a7be",
@@ -3439,34 +3547,36 @@
       "rationale": "Expected ~54.8 combined points; Under 56 is the 53% call \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "93c0f4b947b1a354841affcf8e99b8ae",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Boston Bruins",
-      "away_team": "New York Islanders",
-      "market": "h2h",
-      "pick": "Boston Bruins ML",
-      "selection": "Boston Bruins",
-      "point": null,
-      "prob": 0.5246,
-      "prob_pct": 52.5,
-      "confidence": 0.73,
-      "model_prob_pct": 50.4,
-      "market_prob_pct": 55.1,
+      "game_id": "905903cb978f25e3d19378be9f4d166a",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-28T02:10:00Z",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Philadelphia 76ers",
+      "market": "totals",
+      "pick": "Over 221.5",
+      "selection": "Over",
+      "point": 221.5,
+      "prob": 0.5229,
+      "prob_pct": 52.3,
+      "confidence": 0.67,
+      "model_prob_pct": 54.5,
+      "market_prob_pct": 49.1,
       "fair_price_american": -110,
       "outcomes": [
         {
-          "label": "Boston Bruins ML",
-          "prob_pct": 52.5
+          "label": "Over 221.5",
+          "prob_pct": 52.3
         },
         {
-          "label": "New York Islanders ML",
-          "prob_pct": 47.5
+          "label": "Under 221.5",
+          "prob_pct": 47.7
         }
       ],
-      "context": null,
-      "rationale": "Boston Bruins is the 52% pick to win \u2014 a lean."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~223.3 combined points; Over 221.5 is the 52% call \u2014 a lean. ESPN: game is Final."
     },
     {
       "game_id": "500a7e732e1d2743b1e412c987f7a7be",
@@ -3501,36 +3611,6 @@
       "rationale": "Memphis Tigers is the 52% pick to win \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2026-12-29T01:15:00Z",
-      "home_team": "Detroit Lions",
-      "away_team": "New York Giants",
-      "market": "spreads",
-      "pick": "New York Giants +5.5",
-      "selection": "New York Giants",
-      "point": 5.5,
-      "prob": 0.5206,
-      "prob_pct": 52.1,
-      "confidence": 0.72,
-      "model_prob_pct": 53.8,
-      "market_prob_pct": 49.6,
-      "fair_price_american": -109,
-      "outcomes": [
-        {
-          "label": "New York Giants +5.5",
-          "prob_pct": 52.1
-        },
-        {
-          "label": "Detroit Lions -6",
-          "prob_pct": 47.9
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~4.7-point margin; New York Giants +5.5 is the 52% side to cover \u2014 a lean."
-    },
-    {
       "game_id": "37bc346543da471e067b695b862ccfe9",
       "sport_key": "americanfootball_nfl",
       "sport_title": "NFL",
@@ -3563,94 +3643,66 @@
       "rationale": "Expected ~44.7 combined points; Under 45.5 is the 52% call \u2014 a lean. ESPN: game is Final."
     },
     {
-      "game_id": "cc30631327306a79d55eefb6e8533254",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T03:00:00Z",
-      "home_team": "Los Angeles Kings",
-      "away_team": "Utah Mammoth",
-      "market": "totals",
-      "pick": "Over 6.5",
-      "selection": "Over",
-      "point": 6.5,
-      "prob": 0.5201,
-      "prob_pct": 52.0,
-      "confidence": 0.53,
-      "model_prob_pct": 56.2,
-      "market_prob_pct": 46.3,
-      "fair_price_american": -108,
-      "outcomes": [
-        {
-          "label": "Over 6.5",
-          "prob_pct": 52.0
-        },
-        {
-          "label": "Under 6.5",
-          "prob_pct": 48.0
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~6.9 combined points; Over 6.5 is the 52% call \u2014 a lean."
-    },
-    {
-      "game_id": "9309de3312832381732f0c61d63dbf50",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-26T20:40:00Z",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Charlotte Hornets",
-      "market": "totals",
-      "pick": "Over 216",
-      "selection": "Over",
-      "point": 216.0,
+      "game_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2026-12-29T01:15:00Z",
+      "home_team": "Detroit Lions",
+      "away_team": "New York Giants",
+      "market": "spreads",
+      "pick": "New York Giants +5.5",
+      "selection": "New York Giants",
+      "point": 5.5,
       "prob": 0.52,
       "prob_pct": 52.0,
-      "confidence": 0.68,
-      "model_prob_pct": 53.9,
-      "market_prob_pct": 49.2,
+      "confidence": 0.71,
+      "model_prob_pct": 53.8,
+      "market_prob_pct": 49.4,
       "fair_price_american": -108,
       "outcomes": [
         {
-          "label": "Over 216",
+          "label": "New York Giants +5.5",
           "prob_pct": 52.0
         },
         {
-          "label": "Under 216",
+          "label": "Detroit Lions -6",
           "prob_pct": 48.0
         }
       ],
       "context": null,
-      "rationale": "Expected ~217.6 combined points; Over 216 is the 52% call \u2014 a coin-flip."
+      "rationale": "Expected ~4.7-point margin; New York Giants +5.5 is the 52% side to cover \u2014 a coin-flip."
     },
     {
-      "game_id": "5f1cdbe314b89155d9de7d41a4d30e41",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T03:00:00Z",
-      "home_team": "San Jose Sharks",
-      "away_team": "Vegas Golden Knights",
-      "market": "totals",
-      "pick": "Over 6.5",
-      "selection": "Over",
+      "game_id": "300f25965fc41a09de342864c6acebca",
+      "sport_key": "americanfootball_ncaaf",
+      "sport_title": "NCAAF",
+      "commence_time": "2026-12-28T22:00:00Z",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Duke Blue Devils",
+      "market": "spreads",
+      "pick": "Duke Blue Devils +6.5",
+      "selection": "Duke Blue Devils",
       "point": 6.5,
-      "prob": 0.5198,
-      "prob_pct": 52.0,
-      "confidence": 0.71,
-      "model_prob_pct": 53.6,
-      "market_prob_pct": 49.6,
-      "fair_price_american": -108,
+      "prob": 0.5177,
+      "prob_pct": 51.8,
+      "confidence": 0.74,
+      "model_prob_pct": 53.2,
+      "market_prob_pct": 49.8,
+      "fair_price_american": -107,
       "outcomes": [
         {
-          "label": "Over 6.5",
-          "prob_pct": 52.0
+          "label": "Duke Blue Devils +6.5",
+          "prob_pct": 51.8
         },
         {
-          "label": "Under 6.5",
-          "prob_pct": 48.0
+          "label": "Arizona Wildcats -7",
+          "prob_pct": 48.2
         }
       ],
-      "context": null,
-      "rationale": "Expected ~6.7 combined points; Over 6.5 is the 52% call \u2014 a coin-flip."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~5.7-point margin; Duke Blue Devils +6.5 is the 52% side to cover \u2014 a coin-flip. ESPN: game is Final."
     },
     {
       "game_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
@@ -3683,34 +3735,36 @@
       "rationale": "Expected ~48.6 combined points; Under 49.5 is the 52% call \u2014 a coin-flip."
     },
     {
-      "game_id": "3301eda55963f5f3b07831c63daf38c8",
+      "game_id": "c5c7e995033853dc33d3f59eec77f0d5",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-27T01:10:00Z",
-      "home_team": "Chicago Bulls",
-      "away_team": "Detroit Pistons",
-      "market": "h2h",
-      "pick": "Chicago Bulls ML",
-      "selection": "Chicago Bulls",
-      "point": null,
-      "prob": 0.5165,
-      "prob_pct": 51.7,
-      "confidence": 0.45,
-      "model_prob_pct": 61.1,
-      "market_prob_pct": 39.8,
+      "commence_time": "2026-12-27T23:10:00Z",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Washington Wizards",
+      "market": "totals",
+      "pick": "Under 227.5",
+      "selection": "Under",
+      "point": 227.5,
+      "prob": 0.5158,
+      "prob_pct": 51.6,
+      "confidence": 0.77,
+      "model_prob_pct": 52.5,
+      "market_prob_pct": 50.2,
       "fair_price_american": -107,
       "outcomes": [
         {
-          "label": "Chicago Bulls ML",
-          "prob_pct": 51.7
+          "label": "Under 227.5",
+          "prob_pct": 51.6
         },
         {
-          "label": "Detroit Pistons ML",
-          "prob_pct": 48.3
+          "label": "Over 227.5",
+          "prob_pct": 48.4
         }
       ],
-      "context": null,
-      "rationale": "Chicago Bulls is the 52% pick to win \u2014 a coin-flip."
+      "context": {
+        "notes": "ESPN: game is Final."
+      },
+      "rationale": "Expected ~226.5 combined points; Under 227.5 is the 52% call \u2014 a coin-flip. ESPN: game is Final."
     },
     {
       "game_id": "234bc707ac290092cf9301880e952769",
@@ -3743,128 +3797,34 @@
       "rationale": "NC State Wolfpack +10.5 is the 52% side to cover."
     },
     {
-      "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-01T01:15:00Z",
-      "home_team": "Cincinnati Bengals",
-      "away_team": "Baltimore Ravens",
-      "market": "spreads",
-      "pick": "Baltimore Ravens +7",
-      "selection": "Baltimore Ravens",
-      "point": 7.0,
-      "prob": 0.5146,
-      "prob_pct": 51.5,
-      "confidence": 0.8,
-      "model_prob_pct": 52.2,
-      "market_prob_pct": 50.4,
-      "fair_price_american": -106,
+      "game_id": "8bd1b32adc46d36cd86f9811570feed0",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:30:00Z",
+      "home_team": "Texas Tech Red Raiders",
+      "away_team": "Miss Valley St Delta Devils",
+      "market": "totals",
+      "pick": "Over 135.5",
+      "selection": "Over",
+      "point": 135.5,
+      "prob": 0.5115,
+      "prob_pct": 51.1,
+      "confidence": 0.76,
+      "model_prob_pct": 52.1,
+      "market_prob_pct": 49.8,
+      "fair_price_american": -105,
       "outcomes": [
         {
-          "label": "Baltimore Ravens +7",
-          "prob_pct": 51.5
+          "label": "Over 135.5",
+          "prob_pct": 51.1
         },
         {
-          "label": "Cincinnati Bengals -7",
-          "prob_pct": 48.5
+          "label": "Under 135.5",
+          "prob_pct": 48.9
         }
       ],
       "context": null,
-      "rationale": "Expected ~6.2-point margin; Baltimore Ravens +7 is the 51% side to cover \u2014 a coin-flip."
-    },
-    {
-      "game_id": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T19:00:00Z",
-      "home_team": "Pittsburgh Panthers",
-      "away_team": "James Madison Dukes",
-      "market": "totals",
-      "pick": "Over 49.5",
-      "selection": "Over",
-      "point": 49.5,
-      "prob": 0.512,
-      "prob_pct": 51.2,
-      "confidence": 0.58,
-      "model_prob_pct": null,
-      "market_prob_pct": 51.2,
-      "fair_price_american": -105,
-      "outcomes": [
-        {
-          "label": "Over 49.5",
-          "prob_pct": 51.2
-        },
-        {
-          "label": "Under 49.5",
-          "prob_pct": 48.8
-        }
-      ],
-      "context": {
-        "notes": "ESPN: Wasabi Fenway Bowl."
-      },
-      "rationale": "Over 49.5 is the 51% call. ESPN: Wasabi Fenway Bowl."
-    },
-    {
-      "game_id": "3301eda55963f5f3b07831c63daf38c8",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-27T01:10:00Z",
-      "home_team": "Chicago Bulls",
-      "away_team": "Detroit Pistons",
-      "market": "totals",
-      "pick": "Over 226.5",
-      "selection": "Over",
-      "point": 226.5,
-      "prob": 0.5118,
-      "prob_pct": 51.2,
-      "confidence": 0.78,
-      "model_prob_pct": 51.9,
-      "market_prob_pct": 50.1,
-      "fair_price_american": -105,
-      "outcomes": [
-        {
-          "label": "Over 226.5",
-          "prob_pct": 51.2
-        },
-        {
-          "label": "Under 226.5",
-          "prob_pct": 48.8
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~227.3 combined points; Over 226.5 is the 51% call \u2014 a coin-flip."
-    },
-    {
-      "game_id": "e69eb022c3cc916714a48e311539e72e",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T17:00:00Z",
-      "home_team": "Northwestern Wildcats",
-      "away_team": "Virginia Cavaliers",
-      "market": "spreads",
-      "pick": "Northwestern Wildcats -3",
-      "selection": "Northwestern Wildcats",
-      "point": -3.0,
-      "prob": 0.5118,
-      "prob_pct": 51.2,
-      "confidence": 0.86,
-      "model_prob_pct": 51.3,
-      "market_prob_pct": 51.0,
-      "fair_price_american": -105,
-      "outcomes": [
-        {
-          "label": "Northwestern Wildcats -3",
-          "prob_pct": 51.2
-        },
-        {
-          "label": "Virginia Cavaliers +2.5",
-          "prob_pct": 48.8
-        }
-      ],
-      "context": {
-        "notes": "ESPN: Bad Boy Mowers Pinstripe Bowl."
-      },
-      "rationale": "Expected ~3.5-point margin; Northwestern Wildcats -3 is the 51% side to cover \u2014 a coin-flip. ESPN: Bad Boy Mowers Pinstripe Bowl."
+      "rationale": "Expected ~136.1 combined points; Over 135.5 is the 51% call \u2014 a coin-flip."
     },
     {
       "game_id": "a9323f3671761db3d8268f78f341cfd1",
@@ -3899,36 +3859,66 @@
       "rationale": "Expected ~56.0 combined points; Under 56.5 is the 51% call \u2014 a coin-flip. ESPN: College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl."
     },
     {
-      "game_id": "68a4f15bd92b2fba6805710e62db9180",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T22:30:00Z",
-      "home_team": "Central Michigan Chippewas",
-      "away_team": "Marshall Thundering Herd",
+      "game_id": "b0d271e9ede8a6cbda8abe843811259f",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-28T22:00:00Z",
+      "home_team": "Old Dominion Monarchs",
+      "away_team": "Charleston Southern Buccaneers",
       "market": "totals",
-      "pick": "Over 43.5",
+      "pick": "Over 144.5",
       "selection": "Over",
-      "point": 43.5,
-      "prob": 0.5092,
+      "point": 144.5,
+      "prob": 0.5095,
       "prob_pct": 50.9,
-      "confidence": 0.58,
+      "confidence": 0.59,
       "model_prob_pct": null,
       "market_prob_pct": 50.9,
       "fair_price_american": -104,
       "outcomes": [
         {
-          "label": "Over 43.5",
+          "label": "Over 144.5",
           "prob_pct": 50.9
         },
         {
-          "label": "Under 43.5",
+          "label": "Under 144.5",
+          "prob_pct": 49.1
+        }
+      ],
+      "context": null,
+      "rationale": "Over 144.5 is the 51% call."
+    },
+    {
+      "game_id": "f2e03f9b857485bb13211ee0f5eb5935",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2027-01-03T18:00:00Z",
+      "home_team": "Cleveland Browns",
+      "away_team": "Indianapolis Colts",
+      "market": "spreads",
+      "pick": "Indianapolis Colts +6.5",
+      "selection": "Indianapolis Colts",
+      "point": 6.5,
+      "prob": 0.5092,
+      "prob_pct": 50.9,
+      "confidence": 0.77,
+      "model_prob_pct": 51.4,
+      "market_prob_pct": 50.1,
+      "fair_price_american": -104,
+      "outcomes": [
+        {
+          "label": "Indianapolis Colts +6.5",
+          "prob_pct": 50.9
+        },
+        {
+          "label": "Cleveland Browns -6.5",
           "prob_pct": 49.1
         }
       ],
       "context": {
-        "notes": "ESPN: 68 Ventures Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "Over 43.5 is the 51% call. ESPN: 68 Ventures Bowl."
+      "rationale": "Expected ~6.0-point margin; Indianapolis Colts +6.5 is the 51% side to cover \u2014 a coin-flip. ESPN: game is Final."
     },
     {
       "game_id": "37bc346543da471e067b695b862ccfe9",
@@ -3963,128 +3953,66 @@
       "rationale": "Expected ~4.0-point margin; Houston Texans +4.5 is the 51% side to cover \u2014 a coin-flip. ESPN: game is Final."
     },
     {
-      "game_id": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T19:00:00Z",
-      "home_team": "Pittsburgh Panthers",
-      "away_team": "James Madison Dukes",
+      "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2027-01-01T01:15:00Z",
+      "home_team": "Cincinnati Bengals",
+      "away_team": "Baltimore Ravens",
       "market": "spreads",
-      "pick": "James Madison Dukes -7",
-      "selection": "James Madison Dukes",
-      "point": -7.0,
-      "prob": 0.5089,
+      "pick": "Baltimore Ravens +7",
+      "selection": "Baltimore Ravens",
+      "point": 7.0,
+      "prob": 0.5085,
       "prob_pct": 50.9,
-      "confidence": 0.6,
-      "model_prob_pct": null,
-      "market_prob_pct": 50.9,
-      "fair_price_american": -104,
+      "confidence": 0.81,
+      "model_prob_pct": 51.0,
+      "market_prob_pct": 50.7,
+      "fair_price_american": -103,
       "outcomes": [
         {
-          "label": "James Madison Dukes -7",
+          "label": "Baltimore Ravens +7",
           "prob_pct": 50.9
         },
         {
-          "label": "Pittsburgh Panthers +6.5",
+          "label": "Cincinnati Bengals -7",
           "prob_pct": 49.1
         }
       ],
       "context": {
-        "notes": "ESPN: Wasabi Fenway Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "James Madison Dukes -7 is the 51% side to cover. ESPN: Wasabi Fenway Bowl."
+      "rationale": "Expected ~6.7-point margin; Baltimore Ravens +7 is the 51% side to cover \u2014 a coin-flip. ESPN: game is Final."
     },
     {
-      "game_id": "300f25965fc41a09de342864c6acebca",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-28T22:00:00Z",
-      "home_team": "Arizona Wildcats",
-      "away_team": "Duke Blue Devils",
+      "game_id": "05df94b23600bcb58539bac252393ba0",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T03:00:00Z",
+      "home_team": "Washington Huskies",
+      "away_team": "Cornell Big Red",
       "market": "spreads",
-      "pick": "Duke Blue Devils +5.5",
-      "selection": "Duke Blue Devils",
-      "point": 5.5,
-      "prob": 0.5083,
-      "prob_pct": 50.8,
-      "confidence": 0.77,
-      "model_prob_pct": 51.8,
-      "market_prob_pct": 49.4,
-      "fair_price_american": -103,
-      "outcomes": [
-        {
-          "label": "Duke Blue Devils +5.5",
-          "prob_pct": 50.8
-        },
-        {
-          "label": "Arizona Wildcats -6",
-          "prob_pct": 49.2
-        }
-      ],
-      "context": {
-        "notes": "ESPN: Bad Boy Mowers Pinstripe Bowl."
-      },
-      "rationale": "Expected ~5.3-point margin; Duke Blue Devils +5.5 is the 51% side to cover \u2014 a coin-flip. ESPN: Bad Boy Mowers Pinstripe Bowl."
-    },
-    {
-      "game_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-27T00:10:00Z",
-      "home_team": "Orlando Magic",
-      "away_team": "Toronto Raptors",
-      "market": "spreads",
-      "pick": "Orlando Magic -4",
-      "selection": "Orlando Magic",
-      "point": -4.0,
+      "pick": "Washington Huskies -14.5",
+      "selection": "Washington Huskies",
+      "point": -14.5,
       "prob": 0.5078,
       "prob_pct": 50.8,
-      "confidence": 0.81,
-      "model_prob_pct": 51.3,
-      "market_prob_pct": 50.0,
+      "confidence": 0.6,
+      "model_prob_pct": null,
+      "market_prob_pct": 50.8,
       "fair_price_american": -103,
       "outcomes": [
         {
-          "label": "Orlando Magic -4",
+          "label": "Washington Huskies -14.5",
           "prob_pct": 50.8
         },
         {
-          "label": "Toronto Raptors +3.5",
+          "label": "Cornell Big Red +13.5",
           "prob_pct": 49.2
         }
       ],
       "context": null,
-      "rationale": "Expected ~4.4-point margin; Orlando Magic -4 is the 51% side to cover \u2014 a coin-flip."
-    },
-    {
-      "game_id": "cc30631327306a79d55eefb6e8533254",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T03:00:00Z",
-      "home_team": "Los Angeles Kings",
-      "away_team": "Utah Mammoth",
-      "market": "h2h",
-      "pick": "Utah Mammoth ML",
-      "selection": "Utah Mammoth",
-      "point": null,
-      "prob": 0.5077,
-      "prob_pct": 50.8,
-      "confidence": 0.78,
-      "model_prob_pct": 49.4,
-      "market_prob_pct": 52.6,
-      "fair_price_american": -103,
-      "outcomes": [
-        {
-          "label": "Utah Mammoth ML",
-          "prob_pct": 50.8
-        },
-        {
-          "label": "Los Angeles Kings ML",
-          "prob_pct": 49.2
-        }
-      ],
-      "context": null,
-      "rationale": "Utah Mammoth is the 51% pick to win \u2014 a coin-flip."
+      "rationale": "Washington Huskies -14.5 is the 51% side to cover."
     },
     {
       "game_id": "234bc707ac290092cf9301880e952769",
@@ -4117,64 +4045,34 @@
       "rationale": "Over 156.5 is the 51% call."
     },
     {
-      "game_id": "70b95f3850ff4ba8618fb4864097e523",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Buffalo Sabres",
-      "away_team": "New Jersey Devils",
+      "game_id": "d98dd78f86ea6c6296b9191a1f193391",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T02:00:00Z",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Incarnate Word Cardinals",
       "market": "totals",
-      "pick": "Over 6.5",
-      "selection": "Over",
-      "point": 6.5,
-      "prob": 0.5071,
+      "pick": "Under 149.5",
+      "selection": "Under",
+      "point": 149.5,
+      "prob": 0.507,
       "prob_pct": 50.7,
-      "confidence": 0.84,
-      "model_prob_pct": 50.8,
-      "market_prob_pct": 50.6,
+      "confidence": 0.76,
+      "model_prob_pct": 51.6,
+      "market_prob_pct": 49.4,
       "fair_price_american": -103,
       "outcomes": [
         {
-          "label": "Over 6.5",
+          "label": "Under 149.5",
           "prob_pct": 50.7
         },
         {
-          "label": "Under 6.5",
+          "label": "Over 149.5",
           "prob_pct": 49.3
         }
       ],
       "context": null,
-      "rationale": "Expected ~6.5 combined points; Over 6.5 is the 51% call \u2014 a coin-flip."
-    },
-    {
-      "game_id": "f2e03f9b857485bb13211ee0f5eb5935",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-03T18:00:00Z",
-      "home_team": "Cleveland Browns",
-      "away_team": "Indianapolis Colts",
-      "market": "spreads",
-      "pick": "Indianapolis Colts +5",
-      "selection": "Indianapolis Colts",
-      "point": 5.0,
-      "prob": 0.5069,
-      "prob_pct": 50.7,
-      "confidence": 0.82,
-      "model_prob_pct": 51.2,
-      "market_prob_pct": 49.9,
-      "fair_price_american": -103,
-      "outcomes": [
-        {
-          "label": "Indianapolis Colts +5",
-          "prob_pct": 50.7
-        },
-        {
-          "label": "Cleveland Browns -6",
-          "prob_pct": 49.3
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~5.6-point margin; Indianapolis Colts +5 is the 51% side to cover \u2014 a coin-flip."
+      "rationale": "Expected ~149.0 combined points; Under 149.5 is the 51% call \u2014 a coin-flip."
     },
     {
       "game_id": "acfeda6cc1ee0242b2126833f73262d5",
@@ -4303,66 +4201,66 @@
       "rationale": "Under 47 is the 50% call. ESPN: game is Final."
     },
     {
-      "game_id": "68a4f15bd92b2fba6805710e62db9180",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T22:30:00Z",
-      "home_team": "Central Michigan Chippewas",
-      "away_team": "Marshall Thundering Herd",
-      "market": "spreads",
-      "pick": "Marshall Thundering Herd -4",
-      "selection": "Marshall Thundering Herd",
-      "point": -4.0,
-      "prob": 0.5045,
+      "game_id": "d9a186d988a3ede2a33e504f4890fe52",
+      "sport_key": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "commence_time": "2027-01-03T18:00:00Z",
+      "home_team": "Miami Dolphins",
+      "away_team": "Buffalo Bills",
+      "market": "totals",
+      "pick": "Over 46.5",
+      "selection": "Over",
+      "point": 46.5,
+      "prob": 0.5046,
       "prob_pct": 50.5,
-      "confidence": 0.6,
-      "model_prob_pct": null,
-      "market_prob_pct": 50.5,
+      "confidence": 0.81,
+      "model_prob_pct": 50.5,
+      "market_prob_pct": 50.4,
       "fair_price_american": -102,
       "outcomes": [
         {
-          "label": "Marshall Thundering Herd -4",
+          "label": "Over 46.5",
           "prob_pct": 50.5
         },
         {
-          "label": "Central Michigan Chippewas +3.5",
+          "label": "Under 46.5",
           "prob_pct": 49.5
         }
       ],
       "context": {
-        "notes": "ESPN: 68 Ventures Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "Marshall Thundering Herd -4 is the 50% side to cover. ESPN: 68 Ventures Bowl."
+      "rationale": "Expected ~46.6 combined points; Over 46.5 is the 50% call \u2014 a coin-flip. ESPN: game is Final."
     },
     {
-      "game_id": "f691318dc906e602eb3d1a9e565f7923",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T00:00:00Z",
-      "home_team": "Carolina Hurricanes",
-      "away_team": "Pittsburgh Penguins",
-      "market": "totals",
-      "pick": "Under 6.5",
-      "selection": "Under",
-      "point": 6.5,
-      "prob": 0.5043,
+      "game_id": "6e25088f50cd8557f2fbf145a870ad55",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:30:00Z",
+      "home_team": "Mississippi St Bulldogs",
+      "away_team": "Campbell Fighting Camels",
+      "market": "spreads",
+      "pick": "Campbell Fighting Camels +16.5",
+      "selection": "Campbell Fighting Camels",
+      "point": 16.5,
+      "prob": 0.5041,
       "prob_pct": 50.4,
-      "confidence": 0.75,
-      "model_prob_pct": 51.7,
-      "market_prob_pct": 48.6,
+      "confidence": 0.6,
+      "model_prob_pct": null,
+      "market_prob_pct": 50.4,
       "fair_price_american": -102,
       "outcomes": [
         {
-          "label": "Under 6.5",
+          "label": "Campbell Fighting Camels +16.5",
           "prob_pct": 50.4
         },
         {
-          "label": "Over 6.5",
+          "label": "Mississippi St Bulldogs -16.5",
           "prob_pct": 49.6
         }
       ],
       "context": null,
-      "rationale": "Expected ~6.4 combined points; Under 6.5 is the 50% call \u2014 a coin-flip."
+      "rationale": "Campbell Fighting Camels +16.5 is the 50% side to cover."
     },
     {
       "game_id": "acfeda6cc1ee0242b2126833f73262d5",
@@ -4395,68 +4293,34 @@
       "rationale": "San Diego St Aztecs +9.5 is the 50% side to cover."
     },
     {
-      "game_id": "81b0c9d71581164c4ad3a7649eb2eb90",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T20:30:00Z",
-      "home_team": "North Carolina Tar Heels",
-      "away_team": "Illinois Fighting Illini",
-      "market": "totals",
-      "pick": "Under 47",
-      "selection": "Under",
-      "point": 47.0,
-      "prob": 0.5029,
-      "prob_pct": 50.3,
-      "confidence": 0.59,
+      "game_id": "187caecaf091f8458d10647c13cb7c38",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T01:00:00Z",
+      "home_team": "Tarleton State Texans",
+      "away_team": "West Florida Argonauts",
+      "market": "spreads",
+      "pick": "West Florida Argonauts +7",
+      "selection": "West Florida Argonauts",
+      "point": 7.0,
+      "prob": 0.5036,
+      "prob_pct": 50.4,
+      "confidence": 0.6,
       "model_prob_pct": null,
-      "market_prob_pct": 50.3,
+      "market_prob_pct": 50.4,
       "fair_price_american": -101,
       "outcomes": [
         {
-          "label": "Under 47",
-          "prob_pct": 50.3
+          "label": "West Florida Argonauts +7",
+          "prob_pct": 50.4
         },
         {
-          "label": "Over 47",
-          "prob_pct": 49.7
+          "label": "Tarleton State Texans -7.5",
+          "prob_pct": 49.6
         }
       ],
-      "context": {
-        "notes": "ESPN: Duke's Mayo Bowl."
-      },
-      "rationale": "Under 47 is the 50% call. ESPN: Duke's Mayo Bowl."
-    },
-    {
-      "game_id": "d9a186d988a3ede2a33e504f4890fe52",
-      "sport_key": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "commence_time": "2027-01-03T18:00:00Z",
-      "home_team": "Miami Dolphins",
-      "away_team": "Buffalo Bills",
-      "market": "totals",
-      "pick": "Over 46.5",
-      "selection": "Over",
-      "point": 46.5,
-      "prob": 0.5028,
-      "prob_pct": 50.3,
-      "confidence": 0.81,
-      "model_prob_pct": 50.5,
-      "market_prob_pct": 50.0,
-      "fair_price_american": -101,
-      "outcomes": [
-        {
-          "label": "Over 46.5",
-          "prob_pct": 50.3
-        },
-        {
-          "label": "Under 46.5",
-          "prob_pct": 49.7
-        }
-      ],
-      "context": {
-        "notes": "ESPN: game is Final."
-      },
-      "rationale": "Expected ~46.6 combined points; Over 46.5 is the 50% call \u2014 a coin-flip. ESPN: game is Final."
+      "context": null,
+      "rationale": "West Florida Argonauts +7 is the 50% side to cover."
     },
     {
       "game_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
@@ -4469,26 +4333,86 @@
       "pick": "Under 44.5",
       "selection": "Under",
       "point": 44.5,
-      "prob": 0.5013,
-      "prob_pct": 50.1,
+      "prob": 0.5035,
+      "prob_pct": 50.4,
       "confidence": 0.58,
       "model_prob_pct": null,
-      "market_prob_pct": 50.1,
+      "market_prob_pct": 50.4,
       "fair_price_american": -101,
       "outcomes": [
         {
           "label": "Under 44.5",
-          "prob_pct": 50.1
+          "prob_pct": 50.4
         },
         {
           "label": "Over 44.5",
-          "prob_pct": 49.9
+          "prob_pct": 49.6
         }
       ],
       "context": {
         "notes": "ESPN: game is Final."
       },
       "rationale": "Under 44.5 is the 50% call. ESPN: game is Final."
+    },
+    {
+      "game_id": "05df94b23600bcb58539bac252393ba0",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T03:00:00Z",
+      "home_team": "Washington Huskies",
+      "away_team": "Cornell Big Red",
+      "market": "totals",
+      "pick": "Under 160.5",
+      "selection": "Under",
+      "point": 160.5,
+      "prob": 0.5034,
+      "prob_pct": 50.3,
+      "confidence": 0.59,
+      "model_prob_pct": null,
+      "market_prob_pct": 50.3,
+      "fair_price_american": -101,
+      "outcomes": [
+        {
+          "label": "Under 160.5",
+          "prob_pct": 50.3
+        },
+        {
+          "label": "Over 160.5",
+          "prob_pct": 49.7
+        }
+      ],
+      "context": null,
+      "rationale": "Under 160.5 is the 50% call."
+    },
+    {
+      "game_id": "b0d271e9ede8a6cbda8abe843811259f",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-28T22:00:00Z",
+      "home_team": "Old Dominion Monarchs",
+      "away_team": "Charleston Southern Buccaneers",
+      "market": "spreads",
+      "pick": "Charleston Southern Buccaneers +13",
+      "selection": "Charleston Southern Buccaneers",
+      "point": 13.0,
+      "prob": 0.5029,
+      "prob_pct": 50.3,
+      "confidence": 0.6,
+      "model_prob_pct": null,
+      "market_prob_pct": 50.3,
+      "fair_price_american": -101,
+      "outcomes": [
+        {
+          "label": "Charleston Southern Buccaneers +13",
+          "prob_pct": 50.3
+        },
+        {
+          "label": "Old Dominion Monarchs -14.5",
+          "prob_pct": 49.7
+        }
+      ],
+      "context": null,
+      "rationale": "Charleston Southern Buccaneers +13 is the 50% side to cover."
     },
     {
       "game_id": "2e4a59a16f781cbe48729602229c826b",
@@ -4498,121 +4422,29 @@
       "home_team": "Kentucky Wildcats",
       "away_team": "Penn State Nittany Lions",
       "market": "spreads",
-      "pick": "Penn State Nittany Lions +3",
-      "selection": "Penn State Nittany Lions",
-      "point": 3.0,
-      "prob": 0.501,
-      "prob_pct": 50.1,
-      "confidence": 0.77,
-      "model_prob_pct": 51.1,
-      "market_prob_pct": 48.7,
-      "fair_price_american": -100,
+      "pick": "Kentucky Wildcats -3.5",
+      "selection": "Kentucky Wildcats",
+      "point": -3.5,
+      "prob": 0.5021,
+      "prob_pct": 50.2,
+      "confidence": 0.75,
+      "model_prob_pct": 48.9,
+      "market_prob_pct": 52.1,
+      "fair_price_american": -101,
       "outcomes": [
         {
-          "label": "Penn State Nittany Lions +3",
-          "prob_pct": 50.1
+          "label": "Kentucky Wildcats -3.5",
+          "prob_pct": 50.2
         },
         {
-          "label": "Kentucky Wildcats -3",
-          "prob_pct": 49.9
+          "label": "Penn State Nittany Lions +2.5",
+          "prob_pct": 49.8
         }
       ],
       "context": {
-        "notes": "ESPN: Bad Boy Mowers Pinstripe Bowl."
+        "notes": "ESPN: game is Final."
       },
-      "rationale": "Expected ~2.6-point margin; Penn State Nittany Lions +3 is the 50% side to cover \u2014 a coin-flip. ESPN: Bad Boy Mowers Pinstripe Bowl."
-    },
-    {
-      "game_id": "9309de3312832381732f0c61d63dbf50",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-26T20:40:00Z",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Charlotte Hornets",
-      "market": "spreads",
-      "pick": "Atlanta Hawks -5.5",
-      "selection": "Atlanta Hawks",
-      "point": -5.5,
-      "prob": 0.5008,
-      "prob_pct": 50.1,
-      "confidence": 0.8,
-      "model_prob_pct": 50.7,
-      "market_prob_pct": 49.2,
-      "fair_price_american": -100,
-      "outcomes": [
-        {
-          "label": "Atlanta Hawks -5.5",
-          "prob_pct": 50.1
-        },
-        {
-          "label": "Charlotte Hornets +5",
-          "prob_pct": 49.9
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~5.7-point margin; Atlanta Hawks -5.5 is the 50% side to cover \u2014 a coin-flip."
-    },
-    {
-      "game_id": "81b0c9d71581164c4ad3a7649eb2eb90",
-      "sport_key": "americanfootball_ncaaf",
-      "sport_title": "NCAAF",
-      "commence_time": "2026-12-26T20:30:00Z",
-      "home_team": "North Carolina Tar Heels",
-      "away_team": "Illinois Fighting Illini",
-      "market": "spreads",
-      "pick": "North Carolina Tar Heels -7.5",
-      "selection": "North Carolina Tar Heels",
-      "point": -7.5,
-      "prob": 0.5007,
-      "prob_pct": 50.1,
-      "confidence": 0.6,
-      "model_prob_pct": null,
-      "market_prob_pct": 50.1,
-      "fair_price_american": -100,
-      "outcomes": [
-        {
-          "label": "North Carolina Tar Heels -7.5",
-          "prob_pct": 50.1
-        },
-        {
-          "label": "Illinois Fighting Illini +7",
-          "prob_pct": 49.9
-        }
-      ],
-      "context": {
-        "notes": "ESPN: Duke's Mayo Bowl."
-      },
-      "rationale": "North Carolina Tar Heels -7.5 is the 50% side to cover. ESPN: Duke's Mayo Bowl."
-    },
-    {
-      "game_id": "20565efdaf22f0c9642cd9ff2475a188",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T03:00:00Z",
-      "home_team": "Calgary Flames",
-      "away_team": "Vancouver Canucks",
-      "market": "totals",
-      "pick": "Under 6.5",
-      "selection": "Under",
-      "point": 6.5,
-      "prob": 0.5005,
-      "prob_pct": 50.0,
-      "confidence": 0.83,
-      "model_prob_pct": 49.8,
-      "market_prob_pct": 50.4,
-      "fair_price_american": -100,
-      "outcomes": [
-        {
-          "label": "Under 6.5",
-          "prob_pct": 50.0
-        },
-        {
-          "label": "Over 6.5",
-          "prob_pct": 50.0
-        }
-      ],
-      "context": null,
-      "rationale": "Expected ~6.5 combined points; Under 6.5 is the 50% call \u2014 a coin-flip."
+      "rationale": "Expected ~3.1-point margin; Kentucky Wildcats -3.5 is the 50% side to cover \u2014 a coin-flip. ESPN: game is Final."
     },
     {
       "game_id": "1959255d1e50cb582a1aaece9ae0fa0e",
@@ -4625,66 +4457,126 @@
       "pick": "East Carolina Pirates +15",
       "selection": "East Carolina Pirates",
       "point": 15.0,
-      "prob": 0.5001,
-      "prob_pct": 50.0,
+      "prob": 0.5013,
+      "prob_pct": 50.1,
       "confidence": 0.59,
       "model_prob_pct": null,
-      "market_prob_pct": 50.0,
-      "fair_price_american": -100,
+      "market_prob_pct": 50.1,
+      "fair_price_american": -101,
       "outcomes": [
         {
           "label": "East Carolina Pirates +15",
-          "prob_pct": 50.0
+          "prob_pct": 50.1
         },
         {
           "label": "South Carolina Gamecocks -15.5",
-          "prob_pct": 50.0
+          "prob_pct": 49.9
         }
       ],
       "context": {
         "notes": "ESPN: game is Final."
       },
       "rationale": "East Carolina Pirates +15 is the 50% side to cover. ESPN: game is Final."
+    },
+    {
+      "game_id": "6e25088f50cd8557f2fbf145a870ad55",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:30:00Z",
+      "home_team": "Mississippi St Bulldogs",
+      "away_team": "Campbell Fighting Camels",
+      "market": "totals",
+      "pick": "Under 153.5",
+      "selection": "Under",
+      "point": 153.5,
+      "prob": 0.5008,
+      "prob_pct": 50.1,
+      "confidence": 0.58,
+      "model_prob_pct": null,
+      "market_prob_pct": 50.1,
+      "fair_price_american": -100,
+      "outcomes": [
+        {
+          "label": "Under 153.5",
+          "prob_pct": 50.1
+        },
+        {
+          "label": "Over 153.5",
+          "prob_pct": 49.9
+        }
+      ],
+      "context": null,
+      "rationale": "Under 153.5 is the 50% call."
+    },
+    {
+      "game_id": "187caecaf091f8458d10647c13cb7c38",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T01:00:00Z",
+      "home_team": "Tarleton State Texans",
+      "away_team": "West Florida Argonauts",
+      "market": "totals",
+      "pick": "Over 143",
+      "selection": "Over",
+      "point": 143.0,
+      "prob": 0.5,
+      "prob_pct": 50.0,
+      "confidence": 0.59,
+      "model_prob_pct": null,
+      "market_prob_pct": 50.0,
+      "fair_price_american": 100,
+      "outcomes": [
+        {
+          "label": "Over 143",
+          "prob_pct": 50.0
+        },
+        {
+          "label": "Under 143",
+          "prob_pct": 50.0
+        }
+      ],
+      "context": null,
+      "rationale": "Over 143 is the 50% call."
     }
   ],
   "calibration": {
-    "graded": 9794,
-    "brier": 0.2159,
+    "graded": 10063,
+    "brier": 0.2174,
     "bins": [
       {
         "lo": 0.5,
         "hi": 0.55,
-        "n": 5450,
-        "predicted_pct": 50.6,
+        "n": 5563,
+        "predicted_pct": 50.7,
         "actual_pct": 49.6
       },
       {
         "lo": 0.55,
         "hi": 0.6,
-        "n": 506,
-        "predicted_pct": 57.4,
-        "actual_pct": 51.6
+        "n": 553,
+        "predicted_pct": 57.3,
+        "actual_pct": 54.2
       },
       {
         "lo": 0.6,
         "hi": 0.65,
-        "n": 323,
+        "n": 350,
         "predicted_pct": 62.3,
-        "actual_pct": 61.6
+        "actual_pct": 61.4
       },
       {
         "lo": 0.65,
         "hi": 0.75,
-        "n": 1038,
-        "predicted_pct": 70.7,
-        "actual_pct": 68.5
+        "n": 1109,
+        "predicted_pct": 70.6,
+        "actual_pct": 65.5
       },
       {
         "lo": 0.75,
         "hi": 1.01,
-        "n": 2477,
+        "n": 2488,
         "predicted_pct": 87.5,
-        "actual_pct": 83.9
+        "actual_pct": 84.0
       }
     ],
     "note": ""
